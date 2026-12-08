@@ -1,0 +1,1156 @@
+{
+  "metadata": {
+    "source": "Dictionnaire anglais-français de base (contenu généré pour cohérence avec le dictionnaire duala-français)",
+    "direction": "en-fr",
+    "note": "Structure alignée sur dictionnaire_francais_duala.json. Chaque entrée anglaise pointe vers un tableau d'objets {francais, categorie, contexte?, pluriel?}.",
+    "langues": ["anglais (en)", "français (fr)"]
+  },
+  "lexique": {
+    "a": [
+      { "francais": "un / une", "categorie": "art.", "contexte": "article indéfini" },
+      { "francais": "à", "categorie": "prép.", "contexte": "lieu, direction" }
+    ],
+    "about": [
+      { "francais": "à propos de", "categorie": "prép." },
+      { "francais": "environ", "categorie": "adv.", "contexte": "approximation" }
+    ],
+    "above": [
+      { "francais": "au-dessus de", "categorie": "prép." },
+      { "francais": "au-dessus", "categorie": "adv." }
+    ],
+    "accept": [
+      { "francais": "accepter", "categorie": "v." }
+    ],
+    "ache": [
+      { "francais": "mal", "categorie": "n.", "contexte": "douleur" },
+      { "francais": "faire mal", "categorie": "v.", "contexte": "avoir mal" }
+    ],
+    "add": [
+      { "francais": "ajouter", "categorie": "v." }
+    ],
+    "after": [
+      { "francais": "après", "categorie": "prép." },
+      { "francais": "après que", "categorie": "conj." }
+    ],
+    "again": [
+      { "francais": "encore", "categorie": "adv." },
+      { "francais": "de nouveau", "categorie": "adv." }
+    ],
+    "air": [
+      { "francais": "air", "categorie": "n." },
+      { "francais": "atmosphère", "categorie": "n." }
+    ],
+    "all": [
+      { "francais": "tout", "categorie": "adj." },
+      { "francais": "tous", "categorie": "pron." }
+    ],
+    "always": [
+      { "francais": "toujours", "categorie": "adv." }
+    ],
+    "and": [
+      { "francais": "et", "categorie": "conj." }
+    ],
+    "animal": [
+      { "francais": "animal", "categorie": "n.", "pluriel": "animaux" }
+    ],
+    "answer": [
+      { "francais": "réponse", "categorie": "n." },
+      { "francais": "répondre", "categorie": "v." }
+    ],
+    "apple": [
+      { "francais": "pomme", "categorie": "n." }
+    ],
+    "arm": [
+      { "francais": "bras", "categorie": "n." }
+    ],
+    "around": [
+      { "francais": "autour de", "categorie": "prép." },
+      { "francais": "environ", "categorie": "adv." }
+    ],
+    "ask": [
+      { "francais": "demander", "categorie": "v." },
+      { "francais": "questionner", "categorie": "v." }
+    ],
+    "at": [
+      { "francais": "à", "categorie": "prép." },
+      { "francais": "chez", "categorie": "prép.", "contexte": "chez quelqu'un" }
+    ],
+    "bad": [
+      { "francais": "mauvais", "categorie": "adj." },
+      { "francais": "mal", "categorie": "n." }
+    ],
+    "bag": [
+      { "francais": "sac", "categorie": "n." }
+    ],
+    "banana": [
+      { "francais": "banane", "categorie": "n." }
+    ],
+    "bath": [
+      { "francais": "bain", "categorie": "n." }
+    ],
+    "be": [
+      { "francais": "être", "categorie": "v." }
+    ],
+    "beautiful": [
+      { "francais": "beau / belle", "categorie": "adj." }
+    ],
+    "because": [
+      { "francais": "parce que", "categorie": "conj." }
+    ],
+    "become": [
+      { "francais": "devenir", "categorie": "v." }
+    ],
+    "bed": [
+      { "francais": "lit", "categorie": "n." }
+    ],
+    "before": [
+      { "francais": "avant", "categorie": "prép." },
+      { "francais": "avant que", "categorie": "conj." }
+    ],
+    "begin": [
+      { "francais": "commencer", "categorie": "v." }
+    ],
+    "behind": [
+      { "francais": "derrière", "categorie": "prép." }
+    ],
+    "believe": [
+      { "francais": "croire", "categorie": "v." }
+    ],
+    "below": [
+      { "francais": "sous", "categorie": "prép." },
+      { "francais": "en dessous", "categorie": "adv." }
+    ],
+    "between": [
+      { "francais": "entre", "categorie": "prép." }
+    ],
+    "big": [
+      { "francais": "grand", "categorie": "adj." },
+      { "francais": "gros", "categorie": "adj." }
+    ],
+    "bird": [
+      { "francais": "oiseau", "categorie": "n.", "pluriel": "oiseaux" }
+    ],
+    "black": [
+      { "francais": "noir", "categorie": "adj." }
+    ],
+    "blood": [
+      { "francais": "sang", "categorie": "n." }
+    ],
+    "blue": [
+      { "francais": "bleu", "categorie": "adj." }
+    ],
+    "boat": [
+      { "francais": "bateau", "categorie": "n.", "pluriel": "bateaux" }
+    ],
+    "body": [
+      { "francais": "corps", "categorie": "n." }
+    ],
+    "bone": [
+      { "francais": "os", "categorie": "n." }
+    ],
+    "book": [
+      { "francais": "livre", "categorie": "n." }
+    ],
+    "boy": [
+      { "francais": "garçon", "categorie": "n." }
+    ],
+    "bread": [
+      { "francais": "pain", "categorie": "n." }
+    ],
+    "bring": [
+      { "francais": "apporter", "categorie": "v." }
+    ],
+    "brother": [
+      { "francais": "frère", "categorie": "n." }
+    ],
+    "brown": [
+      { "francais": "brun", "categorie": "adj." }
+    ],
+    "build": [
+      { "francais": "construire", "categorie": "v." },
+      { "francais": "bâtir", "categorie": "v." }
+    ],
+    "buy": [
+      { "francais": "acheter", "categorie": "v." }
+    ],
+    "by": [
+      { "francais": "par", "categorie": "prép." },
+      { "francais": "à côté de", "categorie": "prép." }
+    ],
+    "call": [
+      { "francais": "appeler", "categorie": "v." },
+      { "francais": "appel", "categorie": "n." }
+    ],
+    "can": [
+      { "francais": "pouvoir", "categorie": "v." },
+      { "francais": "boîte de conserve", "categorie": "n." }
+    ],
+    "car": [
+      { "francais": "voiture", "categorie": "n." }
+    ],
+    "cat": [
+      { "francais": "chat", "categorie": "n." }
+    ],
+    "chair": [
+      { "francais": "chaise", "categorie": "n." }
+    ],
+    "change": [
+      { "francais": "changer", "categorie": "v." },
+      { "francais": "changement", "categorie": "n." }
+    ],
+    "child": [
+      { "francais": "enfant", "categorie": "n.", "pluriel": "children" }
+    ],
+    "city": [
+      { "francais": "ville", "categorie": "n." }
+    ],
+    "clean": [
+      { "francais": "propre", "categorie": "adj." },
+      { "francais": "nettoyer", "categorie": "v." }
+    ],
+    "close": [
+      { "francais": "fermer", "categorie": "v." },
+      { "francais": "proche", "categorie": "adj." }
+    ],
+    "clothes": [
+      { "francais": "vêtements", "categorie": "n." }
+    ],
+    "cloud": [
+      { "francais": "nuage", "categorie": "n." }
+    ],
+    "cold": [
+      { "francais": "froid", "categorie": "adj." },
+      { "francais": "rhume", "categorie": "n." }
+    ],
+    "come": [
+      { "francais": "venir", "categorie": "v." }
+    ],
+    "cook": [
+      { "francais": "cuisiner", "categorie": "v." },
+      { "francais": "cuisinier", "categorie": "n." }
+    ],
+    "country": [
+      { "francais": "pays", "categorie": "n." },
+      { "francais": "campagne", "categorie": "n." }
+    ],
+    "cut": [
+      { "francais": "couper", "categorie": "v." }
+    ],
+    "dark": [
+      { "francais": "sombre", "categorie": "adj." },
+      { "francais": "obscur", "categorie": "adj." }
+    ],
+    "daughter": [
+      { "francais": "fille", "categorie": "n.", "contexte": "descendante" }
+    ],
+    "day": [
+      { "francais": "jour", "categorie": "n." },
+      { "francais": "journée", "categorie": "n." }
+    ],
+    "dead": [
+      { "francais": "mort", "categorie": "adj." }
+    ],
+    "dear": [
+      { "francais": "cher", "categorie": "adj.", "contexte": "affectueux" }
+    ],
+    "death": [
+      { "francais": "mort", "categorie": "n." }
+    ],
+    "deep": [
+      { "francais": "profond", "categorie": "adj." }
+    ],
+    "die": [
+      { "francais": "mourir", "categorie": "v." }
+    ],
+    "different": [
+      { "francais": "différent", "categorie": "adj." }
+    ],
+    "difficult": [
+      { "francais": "difficile", "categorie": "adj." }
+    ],
+    "do": [
+      { "francais": "faire", "categorie": "v." }
+    ],
+    "doctor": [
+      { "francais": "médecin", "categorie": "n." },
+      { "francais": "docteur", "categorie": "n." }
+    ],
+    "dog": [
+      { "francais": "chien", "categorie": "n." }
+    ],
+    "door": [
+      { "francais": "porte", "categorie": "n." }
+    ],
+    "down": [
+      { "francais": "en bas", "categorie": "adv." },
+      { "francais": "descendre", "categorie": "v." }
+    ],
+    "drink": [
+      { "francais": "boire", "categorie": "v." },
+      { "francais": "boisson", "categorie": "n." }
+    ],
+    "drive": [
+      { "francais": "conduire", "categorie": "v." }
+    ],
+    "dry": [
+      { "francais": "sec", "categorie": "adj." },
+      { "francais": "sécher", "categorie": "v." }
+    ],
+    "ear": [
+      { "francais": "oreille", "categorie": "n." }
+    ],
+    "earth": [
+      { "francais": "terre", "categorie": "n." }
+    ],
+    "eat": [
+      { "francais": "manger", "categorie": "v." }
+    ],
+    "egg": [
+      { "francais": "œuf", "categorie": "n.", "pluriel": "œufs" }
+    ],
+    "eye": [
+      { "francais": "œil", "categorie": "n.", "pluriel": "yeux" }
+    ],
+    "eight": [
+      { "francais": "huit", "categorie": "num." }
+    ],
+    "evening": [
+      { "francais": "soir", "categorie": "n." },
+      { "francais": "soirée", "categorie": "n." }
+    ],
+    "every": [
+      { "francais": "chaque", "categorie": "adj." },
+      { "francais": "tout", "categorie": "adj." }
+    ],
+    "father": [
+      { "francais": "père", "categorie": "n." }
+    ],
+    "fear": [
+      { "francais": "peur", "categorie": "n." },
+      { "francais": "craindre", "categorie": "v." }
+    ],
+    "few": [
+      { "francais": "peu", "categorie": "adj." },
+      { "francais": "quelques", "categorie": "adj." }
+    ],
+    "find": [
+      { "francais": "trouver", "categorie": "v." }
+    ],
+    "fire": [
+      { "francais": "feu", "categorie": "n." }
+    ],
+    "fish": [
+      { "francais": "poisson", "categorie": "n." }
+    ],
+    "five": [
+      { "francais": "cinq", "categorie": "num." }
+    ],
+    "flower": [
+      { "francais": "fleur", "categorie": "n." }
+    ],
+    "fly": [
+      { "francais": "voler", "categorie": "v.", "contexte": "dans l'air" },
+      { "francais": "mouche", "categorie": "n." }
+    ],
+    "food": [
+      { "francais": "nourriture", "categorie": "n." }
+    ],
+    "foot": [
+      { "francais": "pied", "categorie": "n." }
+    ],
+    "for": [
+      { "francais": "pour", "categorie": "prép." },
+      { "francais": "pendant", "categorie": "prép." }
+    ],
+    "four": [
+      { "francais": "quatre", "categorie": "num." }
+    ],
+    "friend": [
+      { "francais": "ami", "categorie": "n." }
+    ],
+    "from": [
+      { "francais": "de", "categorie": "prép." },
+      { "francais": "depuis", "categorie": "prép." }
+    ],
+    "fruit": [
+      { "francais": "fruit", "categorie": "n." }
+    ],
+    "full": [
+      { "francais": "plein", "categorie": "adj." }
+    ],
+    "give": [
+      { "francais": "donner", "categorie": "v." }
+    ],
+    "go": [
+      { "francais": "aller", "categorie": "v." }
+    ],
+    "god": [
+      { "francais": "dieu", "categorie": "n." }
+    ],
+    "good": [
+      { "francais": "bon", "categorie": "adj." },
+      { "francais": "bien", "categorie": "adv." }
+    ],
+    "goodbye": [
+      { "francais": "au revoir", "categorie": "interj." }
+    ],
+    "grass": [
+      { "francais": "herbe", "categorie": "n." }
+    ],
+    "green": [
+      { "francais": "vert", "categorie": "adj." }
+    ],
+    "ground": [
+      { "francais": "sol", "categorie": "n." },
+      { "francais": "terre", "categorie": "n." }
+    ],
+    "grow": [
+      { "francais": "grandir", "categorie": "v." },
+      { "francais": "pousser", "categorie": "v.", "contexte": "plante" }
+    ],
+    "hair": [
+      { "francais": "cheveu", "categorie": "n.", "pluriel": "cheveux" }
+    ],
+    "hand": [
+      { "francais": "main", "categorie": "n." }
+    ],
+    "happy": [
+      { "francais": "heureux", "categorie": "adj." }
+    ],
+    "hard": [
+      { "francais": "dur", "categorie": "adj." },
+      { "francais": "difficile", "categorie": "adj." }
+    ],
+    "hat": [
+      { "francais": "chapeau", "categorie": "n.", "pluriel": "chapeaux" }
+    ],
+    "have": [
+      { "francais": "avoir", "categorie": "v." }
+    ],
+    "he": [
+      { "francais": "il", "categorie": "pron." }
+    ],
+    "head": [
+      { "francais": "tête", "categorie": "n." }
+    ],
+    "hear": [
+      { "francais": "entendre", "categorie": "v." }
+    ],
+    "heart": [
+      { "francais": "cœur", "categorie": "n." }
+    ],
+    "hello": [
+      { "francais": "bonjour", "categorie": "interj." },
+      { "francais": "salut", "categorie": "interj." }
+    ],
+    "help": [
+      { "francais": "aider", "categorie": "v." },
+      { "francais": "aide", "categorie": "n." }
+    ],
+    "here": [
+      { "francais": "ici", "categorie": "adv." }
+    ],
+    "hide": [
+      { "francais": "cacher", "categorie": "v." }
+    ],
+    "high": [
+      { "francais": "haut", "categorie": "adj." }
+    ],
+    "home": [
+      { "francais": "maison", "categorie": "n." },
+      { "francais": "foyer", "categorie": "n." }
+    ],
+    "hope": [
+      { "francais": "espoir", "categorie": "n." },
+      { "francais": "espérer", "categorie": "v." }
+    ],
+    "horse": [
+      { "francais": "cheval", "categorie": "n.", "pluriel": "chevaux" }
+    ],
+    "hot": [
+      { "francais": "chaud", "categorie": "adj." }
+    ],
+    "house": [
+      { "francais": "maison", "categorie": "n." }
+    ],
+    "how": [
+      { "francais": "comment", "categorie": "adv." }
+    ],
+    "hungry": [
+      { "francais": "affamé", "categorie": "adj." }
+    ],
+    "husband": [
+      { "francais": "mari", "categorie": "n." }
+    ],
+    "i": [
+      { "francais": "je", "categorie": "pron." }
+    ],
+    "if": [
+      { "francais": "si", "categorie": "conj." }
+    ],
+    "in": [
+      { "francais": "dans", "categorie": "prép." },
+      { "francais": "en", "categorie": "prép." }
+    ],
+    "inside": [
+      { "francais": "à l'intérieur", "categorie": "adv." },
+      { "francais": "dans", "categorie": "prép." }
+    ],
+    "island": [
+      { "francais": "île", "categorie": "n." }
+    ],
+    "it": [
+      { "francais": "il / elle", "categorie": "pron.", "contexte": "chose" },
+      { "francais": "ça", "categorie": "pron." }
+    ],
+    "job": [
+      { "francais": "travail", "categorie": "n." },
+      { "francais": "emploi", "categorie": "n." }
+    ],
+    "jump": [
+      { "francais": "sauter", "categorie": "v." }
+    ],
+    "keep": [
+      { "francais": "garder", "categorie": "v." }
+    ],
+    "key": [
+      { "francais": "clé", "categorie": "n." },
+      { "francais": "clef", "categorie": "n." }
+    ],
+    "kill": [
+      { "francais": "tuer", "categorie": "v." }
+    ],
+    "king": [
+      { "francais": "roi", "categorie": "n." }
+    ],
+    "know": [
+      { "francais": "savoir", "categorie": "v." },
+      { "francais": "connaître", "categorie": "v." }
+    ],
+    "lake": [
+      { "francais": "lac", "categorie": "n." }
+    ],
+    "language": [
+      { "francais": "langue", "categorie": "n." },
+      { "francais": "langage", "categorie": "n." }
+    ],
+    "large": [
+      { "francais": "grand", "categorie": "adj." },
+      { "francais": "large", "categorie": "adj." }
+    ],
+    "laugh": [
+      { "francais": "rire", "categorie": "v." }
+    ],
+    "learn": [
+      { "francais": "apprendre", "categorie": "v." }
+    ],
+    "leave": [
+      { "francais": "partir", "categorie": "v." },
+      { "francais": "quitter", "categorie": "v." }
+    ],
+    "left": [
+      { "francais": "gauche", "categorie": "n." },
+      { "francais": "parti", "categorie": "adj.", "contexte": "participe passé de leave" }
+    ],
+    "leg": [
+      { "francais": "jambe", "categorie": "n." }
+    ],
+    "letter": [
+      { "francais": "lettre", "categorie": "n." }
+    ],
+    "life": [
+      { "francais": "vie", "categorie": "n." }
+    ],
+    "light": [
+      { "francais": "lumière", "categorie": "n." },
+      { "francais": "léger", "categorie": "adj." }
+    ],
+    "like": [
+      { "francais": "aimer", "categorie": "v." },
+      { "francais": "comme", "categorie": "prép." }
+    ],
+    "listen": [
+      { "francais": "écouter", "categorie": "v." }
+    ],
+    "little": [
+      { "francais": "petit", "categorie": "adj." },
+      { "francais": "peu", "categorie": "adv." }
+    ],
+    "live": [
+      { "francais": "vivre", "categorie": "v." },
+      { "francais": "habiter", "categorie": "v." }
+    ],
+    "long": [
+      { "francais": "long", "categorie": "adj." }
+    ],
+    "look": [
+      { "francais": "regarder", "categorie": "v." }
+    ],
+    "lose": [
+      { "francais": "perdre", "categorie": "v." }
+    ],
+    "love": [
+      { "francais": "amour", "categorie": "n." },
+      { "francais": "aimer", "categorie": "v." }
+    ],
+    "make": [
+      { "francais": "faire", "categorie": "v." },
+      { "francais": "fabriquer", "categorie": "v." }
+    ],
+    "man": [
+      { "francais": "homme", "categorie": "n.", "pluriel": "men" }
+    ],
+    "many": [
+      { "francais": "beaucoup", "categorie": "adv." },
+      { "francais": "nombreux", "categorie": "adj." }
+    ],
+    "meat": [
+      { "francais": "viande", "categorie": "n." }
+    ],
+    "meet": [
+      { "francais": "rencontrer", "categorie": "v." }
+    ],
+    "milk": [
+      { "francais": "lait", "categorie": "n." }
+    ],
+    "money": [
+      { "francais": "argent", "categorie": "n." }
+    ],
+    "moon": [
+      { "francais": "lune", "categorie": "n." }
+    ],
+    "morning": [
+      { "francais": "matin", "categorie": "n." },
+      { "francais": "matinée", "categorie": "n." }
+    ],
+    "mother": [
+      { "francais": "mère", "categorie": "n." }
+    ],
+    "mountain": [
+      { "francais": "montagne", "categorie": "n." }
+    ],
+    "mouth": [
+      { "francais": "bouche", "categorie": "n." }
+    ],
+    "move": [
+      { "francais": "bouger", "categorie": "v." },
+      { "francais": "déplacer", "categorie": "v." }
+    ],
+    "music": [
+      { "francais": "musique", "categorie": "n." }
+    ],
+    "name": [
+      { "francais": "nom", "categorie": "n." }
+    ],
+    "near": [
+      { "francais": "près de", "categorie": "prép." },
+      { "francais": "proche", "categorie": "adj." }
+    ],
+    "neck": [
+      { "francais": "cou", "categorie": "n." }
+    ],
+    "new": [
+      { "francais": "nouveau", "categorie": "adj." }
+    ],
+    "news": [
+      { "francais": "nouvelles", "categorie": "n." }
+    ],
+    "night": [
+      { "francais": "nuit", "categorie": "n." }
+    ],
+    "nine": [
+      { "francais": "neuf", "categorie": "num." }
+    ],
+    "no": [
+      { "francais": "non", "categorie": "adv." }
+    ],
+    "nose": [
+      { "francais": "nez", "categorie": "n." }
+    ],
+    "not": [
+      { "francais": "ne ... pas", "categorie": "adv." }
+    ],
+    "nothing": [
+      { "francais": "rien", "categorie": "pron." }
+    ],
+    "now": [
+      { "francais": "maintenant", "categorie": "adv." }
+    ],
+    "number": [
+      { "francais": "nombre", "categorie": "n." },
+      { "francais": "numéro", "categorie": "n." }
+    ],
+    "of": [
+      { "francais": "de", "categorie": "prép." }
+    ],
+    "old": [
+      { "francais": "vieux", "categorie": "adj." },
+      { "francais": "ancien", "categorie": "adj." }
+    ],
+    "on": [
+      { "francais": "sur", "categorie": "prép." }
+    ],
+    "one": [
+      { "francais": "un", "categorie": "num." }
+    ],
+    "only": [
+      { "francais": "seulement", "categorie": "adv." },
+      { "francais": "seul", "categorie": "adj." }
+    ],
+    "open": [
+      { "francais": "ouvrir", "categorie": "v." },
+      { "francais": "ouvert", "categorie": "adj." }
+    ],
+    "or": [
+      { "francais": "ou", "categorie": "conj." }
+    ],
+    "other": [
+      { "francais": "autre", "categorie": "adj." }
+    ],
+    "out": [
+      { "francais": "dehors", "categorie": "adv." }
+    ],
+    "outside": [
+      { "francais": "dehors", "categorie": "adv." },
+      { "francais": "extérieur", "categorie": "n." }
+    ],
+    "over": [
+      { "francais": "au-dessus de", "categorie": "prép." },
+      { "francais": "fini", "categorie": "adj." }
+    ],
+    "paper": [
+      { "francais": "papier", "categorie": "n." }
+    ],
+    "parent": [
+      { "francais": "parent", "categorie": "n." }
+    ],
+    "people": [
+      { "francais": "gens", "categorie": "n." },
+      { "francais": "peuple", "categorie": "n." }
+    ],
+    "picture": [
+      { "francais": "image", "categorie": "n." },
+      { "francais": "photo", "categorie": "n." }
+    ],
+    "place": [
+      { "francais": "lieu", "categorie": "n." },
+      { "francais": "endroit", "categorie": "n." }
+    ],
+    "plant": [
+      { "francais": "plante", "categorie": "n." },
+      { "francais": "planter", "categorie": "v." }
+    ],
+    "play": [
+      { "francais": "jouer", "categorie": "v." },
+      { "francais": "jeu", "categorie": "n." }
+    ],
+    "please": [
+      { "francais": "s'il te plaît", "categorie": "interj." },
+      { "francais": "s'il vous plaît", "categorie": "interj." }
+    ],
+    "poor": [
+      { "francais": "pauvre", "categorie": "adj." }
+    ],
+    "pull": [
+      { "francais": "tirer", "categorie": "v." }
+    ],
+    "push": [
+      { "francais": "pousser", "categorie": "v." }
+    ],
+    "put": [
+      { "francais": "mettre", "categorie": "v." },
+      { "francais": "poser", "categorie": "v." }
+    ],
+    "question": [
+      { "francais": "question", "categorie": "n." }
+    ],
+    "rain": [
+      { "francais": "pluie", "categorie": "n." }
+    ],
+    "read": [
+      { "francais": "lire", "categorie": "v." }
+    ],
+    "red": [
+      { "francais": "rouge", "categorie": "adj." }
+    ],
+    "remember": [
+      { "francais": "se souvenir", "categorie": "v." }
+    ],
+    "rice": [
+      { "francais": "riz", "categorie": "n." }
+    ],
+    "right": [
+      { "francais": "droite", "categorie": "n." },
+      { "francais": "correct", "categorie": "adj." }
+    ],
+    "river": [
+      { "francais": "rivière", "categorie": "n." },
+      { "francais": "fleuve", "categorie": "n." }
+    ],
+    "road": [
+      { "francais": "route", "categorie": "n." }
+    ],
+    "room": [
+      { "francais": "chambre", "categorie": "n." },
+      { "francais": "pièce", "categorie": "n." }
+    ],
+    "run": [
+      { "francais": "courir", "categorie": "v." }
+    ],
+    "sad": [
+      { "francais": "triste", "categorie": "adj." }
+    ],
+    "salt": [
+      { "francais": "sel", "categorie": "n." }
+    ],
+    "same": [
+      { "francais": "même", "categorie": "adj." }
+    ],
+    "say": [
+      { "francais": "dire", "categorie": "v." }
+    ],
+    "school": [
+      { "francais": "école", "categorie": "n." }
+    ],
+    "sea": [
+      { "francais": "mer", "categorie": "n." }
+    ],
+    "see": [
+      { "francais": "voir", "categorie": "v." }
+    ],
+    "seven": [
+      { "francais": "sept", "categorie": "num." }
+    ],
+    "she": [
+      { "francais": "elle", "categorie": "pron." }
+    ],
+    "ship": [
+      { "francais": "navire", "categorie": "n." }
+    ],
+    "shirt": [
+      { "francais": "chemise", "categorie": "n." }
+    ],
+    "shoe": [
+      { "francais": "chaussure", "categorie": "n." }
+    ],
+    "shop": [
+      { "francais": "magasin", "categorie": "n." }
+    ],
+    "short": [
+      { "francais": "court", "categorie": "adj." },
+      { "francais": "petit", "categorie": "adj." }
+    ],
+    "show": [
+      { "francais": "montrer", "categorie": "v." }
+    ],
+    "sick": [
+      { "francais": "malade", "categorie": "adj." }
+    ],
+    "sing": [
+      { "francais": "chanter", "categorie": "v." }
+    ],
+    "sister": [
+      { "francais": "sœur", "categorie": "n." }
+    ],
+    "sit": [
+      { "francais": "s'asseoir", "categorie": "v." }
+    ],
+    "six": [
+      { "francais": "six", "categorie": "num." }
+    ],
+    "skin": [
+      { "francais": "peau", "categorie": "n." }
+    ],
+    "sky": [
+      { "francais": "ciel", "categorie": "n." }
+    ],
+    "sleep": [
+      { "francais": "dormir", "categorie": "v." },
+      { "francais": "sommeil", "categorie": "n." }
+    ],
+    "small": [
+      { "francais": "petit", "categorie": "adj." }
+    ],
+    "smell": [
+      { "francais": "sentir", "categorie": "v." },
+      { "francais": "odeur", "categorie": "n." }
+    ],
+    "smoke": [
+      { "francais": "fumée", "categorie": "n." },
+      { "francais": "fumer", "categorie": "v." }
+    ],
+    "snow": [
+      { "francais": "neige", "categorie": "n." }
+    ],
+    "so": [
+      { "francais": "donc", "categorie": "conj." },
+      { "francais": "si", "categorie": "adv." }
+    ],
+    "some": [
+      { "francais": "quelques", "categorie": "adj." },
+      { "francais": "du / de la", "categorie": "art." }
+    ],
+    "son": [
+      { "francais": "fils", "categorie": "n." }
+    ],
+    "song": [
+      { "francais": "chanson", "categorie": "n." }
+    ],
+    "soon": [
+      { "francais": "bientôt", "categorie": "adv." }
+    ],
+    "speak": [
+      { "francais": "parler", "categorie": "v." }
+    ],
+    "stand": [
+      { "francais": "se lever", "categorie": "v." },
+      { "francais": "être debout", "categorie": "loc. v." }
+    ],
+    "star": [
+      { "francais": "étoile", "categorie": "n." }
+    ],
+    "stay": [
+      { "francais": "rester", "categorie": "v." }
+    ],
+    "stone": [
+      { "francais": "pierre", "categorie": "n." }
+    ],
+    "stop": [
+      { "francais": "arrêter", "categorie": "v." },
+      { "francais": "arrêt", "categorie": "n." }
+    ],
+    "street": [
+      { "francais": "rue", "categorie": "n." }
+    ],
+    "strong": [
+      { "francais": "fort", "categorie": "adj." }
+    ],
+    "student": [
+      { "francais": "étudiant", "categorie": "n." }
+    ],
+    "sun": [
+      { "francais": "soleil", "categorie": "n." }
+    ],
+    "table": [
+      { "francais": "table", "categorie": "n." }
+    ],
+    "take": [
+      { "francais": "prendre", "categorie": "v." }
+    ],
+    "talk": [
+      { "francais": "parler", "categorie": "v." },
+      { "francais": "conversation", "categorie": "n." }
+    ],
+    "tea": [
+      { "francais": "thé", "categorie": "n." }
+    ],
+    "teach": [
+      { "francais": "enseigner", "categorie": "v." }
+    ],
+    "tell": [
+      { "francais": "dire", "categorie": "v." },
+      { "francais": "raconter", "categorie": "v." }
+    ],
+    "ten": [
+      { "francais": "dix", "categorie": "num." }
+    ],
+    "thank you": [
+      { "francais": "merci", "categorie": "interj." }
+    ],
+    "that": [
+      { "francais": "ce / cette", "categorie": "adj. dém." },
+      { "francais": "que", "categorie": "conj." }
+    ],
+    "there": [
+      { "francais": "là", "categorie": "adv." },
+      { "francais": "il y a", "categorie": "loc. v." }
+    ],
+    "they": [
+      { "francais": "ils / elles", "categorie": "pron." }
+    ],
+    "thing": [
+      { "francais": "chose", "categorie": "n." }
+    ],
+    "think": [
+      { "francais": "penser", "categorie": "v." }
+    ],
+    "this": [
+      { "francais": "ceci", "categorie": "pron. dém." },
+      { "francais": "ce / cette", "categorie": "adj. dém." }
+    ],
+    "three": [
+      { "francais": "trois", "categorie": "num." }
+    ],
+    "time": [
+      { "francais": "temps", "categorie": "n." },
+      { "francais": "heure", "categorie": "n." }
+    ],
+    "to": [
+      { "francais": "à", "categorie": "prép." },
+      { "francais": "vers", "categorie": "prép." }
+    ],
+    "today": [
+      { "francais": "aujourd'hui", "categorie": "adv." }
+    ],
+    "tomorrow": [
+      { "francais": "demain", "categorie": "adv." }
+    ],
+    "tongue": [
+      { "francais": "langue", "categorie": "n.", "contexte": "organe" }
+    ],
+    "tooth": [
+      { "francais": "dent", "categorie": "n.", "pluriel": "teeth" }
+    ],
+    "town": [
+      { "francais": "ville", "categorie": "n." },
+      { "francais": "bourg", "categorie": "n." }
+    ],
+    "tree": [
+      { "francais": "arbre", "categorie": "n." }
+    ],
+    "true": [
+      { "francais": "vrai", "categorie": "adj." }
+    ],
+    "try": [
+      { "francais": "essayer", "categorie": "v." }
+    ],
+    "turn": [
+      { "francais": "tourner", "categorie": "v." }
+    ],
+    "two": [
+      { "francais": "deux", "categorie": "num." }
+    ],
+    "under": [
+      { "francais": "sous", "categorie": "prép." }
+    ],
+    "understand": [
+      { "francais": "comprendre", "categorie": "v." }
+    ],
+    "up": [
+      { "francais": "en haut", "categorie": "adv." },
+      { "francais": "monter", "categorie": "v." }
+    ],
+    "use": [
+      { "francais": "utiliser", "categorie": "v." },
+      { "francais": "usage", "categorie": "n." }
+    ],
+    "very": [
+      { "francais": "très", "categorie": "adv." }
+    ],
+    "village": [
+      { "francais": "village", "categorie": "n." }
+    ],
+    "wait": [
+      { "francais": "attendre", "categorie": "v." }
+    ],
+    "walk": [
+      { "francais": "marcher", "categorie": "v." },
+      { "francais": "promenade", "categorie": "n." }
+    ],
+    "want": [
+      { "francais": "vouloir", "categorie": "v." }
+    ],
+    "war": [
+      { "francais": "guerre", "categorie": "n." }
+    ],
+    "warm": [
+      { "francais": "chaud", "categorie": "adj." }
+    ],
+    "water": [
+      { "francais": "eau", "categorie": "n." }
+    ],
+    "we": [
+      { "francais": "nous", "categorie": "pron." }
+    ],
+    "wear": [
+      { "francais": "porter", "categorie": "v.", "contexte": "vêtement" }
+    ],
+    "weather": [
+      { "francais": "temps", "categorie": "n.", "contexte": "météo" }
+    ],
+    "week": [
+      { "francais": "semaine", "categorie": "n." }
+    ],
+    "well": [
+      { "francais": "bien", "categorie": "adv." },
+      { "francais": "puits", "categorie": "n." }
+    ],
+    "what": [
+      { "francais": "quoi", "categorie": "pron. interr." },
+      { "francais": "quel", "categorie": "adj. interr." }
+    ],
+    "when": [
+      { "francais": "quand", "categorie": "adv. interr." }
+    ],
+    "where": [
+      { "francais": "où", "categorie": "adv. interr." }
+    ],
+    "white": [
+      { "francais": "blanc", "categorie": "adj." }
+    ],
+    "who": [
+      { "francais": "qui", "categorie": "pron. interr." }
+    ],
+    "why": [
+      { "francais": "pourquoi", "categorie": "adv. interr." }
+    ],
+    "wife": [
+      { "francais": "épouse", "categorie": "n." },
+      { "francais": "femme", "categorie": "n.", "contexte": "conjointe" }
+    ],
+    "win": [
+      { "francais": "gagner", "categorie": "v." }
+    ],
+    "wind": [
+      { "francais": "vent", "categorie": "n." }
+    ],
+    "window": [
+      { "francais": "fenêtre", "categorie": "n." }
+    ],
+    "wine": [
+      { "francais": "vin", "categorie": "n." }
+    ],
+    "woman": [
+      { "francais": "femme", "categorie": "n.", "pluriel": "women" }
+    ],
+    "wood": [
+      { "francais": "bois", "categorie": "n." }
+    ],
+    "word": [
+      { "francais": "mot", "categorie": "n." },
+      { "francais": "parole", "categorie": "n." }
+    ],
+    "work": [
+      { "francais": "travailler", "categorie": "v." },
+      { "francais": "travail", "categorie": "n." }
+    ],
+    "world": [
+      { "francais": "monde", "categorie": "n." }
+    ],
+    "write": [
+      { "francais": "écrire", "categorie": "v." }
+    ],
+    "year": [
+      { "francais": "année", "categorie": "n." },
+      { "francais": "an", "categorie": "n." }
+    ],
+    "yellow": [
+      { "francais": "jaune", "categorie": "adj." }
+    ],
+    "yes": [
+      { "francais": "oui", "categorie": "adv." }
+    ],
+    "yesterday": [
+      { "francais": "hier", "categorie": "adv." }
+    ],
+    "you": [
+      { "francais": "tu / vous", "categorie": "pron." }
+    ],
+    "young": [
+      { "francais": "jeune", "categorie": "adj." }
+    ],
+    "zero": [
+      { "francais": "zéro", "categorie": "num." }
+    ]
+  }
+}

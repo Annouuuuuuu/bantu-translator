@@ -1,0 +1,4898 @@
+{
+  "metadata": {
+    "source": "Paul Helmlinger - Dictionnaire duala-français suivi d'un lexique français-duala (Éditions Klincksieck, 1972)",
+    "direction": "fr-duala",
+    "note": "Alphabet phonétique duala standardisé (ɓ, ɗ, ɛ, ɔ, ŋ, ny). Pour générer l'intégralité des ~15 000 entrées depuis le fichier duala_djvu.txt, utilisez le script parser_helmlinger.py inclus."
+  },
+  "lexique": {
+    "a": [
+      {
+        "duala": "o",
+        "categorie": "prép.",
+        "contexte": "lieu, direction"
+      },
+      {
+        "duala": "na",
+        "categorie": "prép.",
+        "contexte": "avec, et"
+      },
+      {
+        "duala": "á",
+        "categorie": "préposition",
+        "contexte": "à, dans, sur, vers"
+      }
+    ],
+    "abaisser": [
+      {
+        "duala": "siba",
+        "categorie": "v.",
+        "contexte": "faire descendre"
+      },
+      {
+        "duala": "sibise",
+        "categorie": "v.",
+        "contexte": "humilier, abaisser"
+      }
+    ],
+    "abandonner": [
+      {
+        "duala": "dia",
+        "categorie": "v.",
+        "contexte": "laisser"
+      },
+      {
+        "duala": "esele",
+        "categorie": "v.",
+        "contexte": "lâcher, abandonner"
+      }
+    ],
+    "abeille": [
+      {
+        "duala": "ndombe",
+        "categorie": "n.",
+        "pluriel": "ndombe"
+      }
+    ],
+    "aboyer": [
+      {
+        "duala": "bɔ",
+        "categorie": "v."
+      }
+    ],
+    "accessibilité": [
+      {
+        "duala": "wonja",
+        "categorie": "n.",
+        "contexte": "l'accessibilité, l'accès, l'autorisation"
+      }
+    ],
+    "accompagnement": [
+      {
+        "duala": "bedíédí",
+        "categorie": "n.",
+        "contexte": "l'accompagnement, la conduite, la manière de diriger"
+      }
+    ],
+    "accumuler": [
+      {
+        "duala": "onge",
+        "categorie": "v.",
+        "contexte": "accumuler, entasser, remplir, fill"
+      },
+      {
+        "duala": "kokwa",
+        "categorie": "v.",
+        "contexte": "accumuler, ramasser, grappiller"
+      },
+      {
+        "duala": "kokwo",
+        "categorie": "v.",
+        "contexte": "accumuler, ramasser, grappiller"
+      }
+    ],
+    "accès": [
+      {
+        "duala": "wonja",
+        "categorie": "n.",
+        "contexte": "l'accès, l'accessibilité, l'autorisation"
+      }
+    ],
+    "acheter": [
+      {
+        "duala": "anda",
+        "categorie": "v."
+      },
+      {
+        "duala": "sómbɔ",
+        "categorie": "verbe"
+      }
+    ],
+    "acquitter": [
+      {
+        "duala": "sáwa",
+        "categorie": "v.",
+        "contexte": "acquitter, rembourser"
+      }
+    ],
+    "acquérir": [
+      {
+        "duala": "sómbɔ",
+        "categorie": "verbe"
+      }
+    ],
+    "actif": [
+      {
+        "duala": "wálamene",
+        "categorie": "adj.",
+        "contexte": "actif, occupé"
+      }
+    ],
+    "activer": [
+      {
+        "duala": "wálamene",
+        "categorie": "v.",
+        "contexte": "activer, presser"
+      }
+    ],
+    "actuellement": [
+      {
+        "duala": "tátan",
+        "categorie": "adv.",
+        "contexte": "actuellement, maintenant"
+      }
+    ],
+    "affaire": [
+      {
+        "duala": "bwambo",
+        "categorie": "nom"
+      }
+    ],
+    "affection": [
+      {
+        "duala": "ndólo",
+        "categorie": "nom"
+      }
+    ],
+    "aider": [
+      {
+        "duala": "ongwane",
+        "categorie": "v."
+      },
+      {
+        "duala": "ɔ́ŋgwanɛ",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "óngwane",
+        "categorie": "v.",
+        "contexte": "aider, secourir, assister, avoir recours à quelque chose"
+      }
+    ],
+    "aimer": [
+      {
+        "duala": "tɔndɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "síŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "ajouter": [
+      {
+        "duala": "onga",
+        "categorie": "v.",
+        "contexte": "ajouter, allonger, prolonger, relier"
+      }
+    ],
+    "aller": [
+      {
+        "duala": "ala",
+        "categorie": "v."
+      },
+      {
+        "duala": "kɛ",
+        "categorie": "v."
+      }
+    ],
+    "aller à la chasse": [
+      {
+        "duala": "jángwa",
+        "categorie": "verbe"
+      }
+    ],
+    "allonger": [
+      {
+        "duala": "onga",
+        "categorie": "v.",
+        "contexte": "allonger, ajouter, prolonger"
+      }
+    ],
+    "allégresse": [
+      {
+        "duala": "mwɛ́ŋgɛ́",
+        "categorie": "nom"
+      }
+    ],
+    "alors": [
+      {
+        "duala": "denge",
+        "categorie": "adv.",
+        "contexte": "alors, ensuite, puis"
+      }
+    ],
+    "amende": [
+      {
+        "duala": "bekókísédí",
+        "categorie": "n.",
+        "contexte": "l'amende, la punition, la condamnation"
+      }
+    ],
+    "amendement": [
+      {
+        "duala": "mpongulan",
+        "categorie": "n.",
+        "contexte": "l'amendement, la rectification, la correction"
+      }
+    ],
+    "ami": [
+      {
+        "duala": "dikɔm",
+        "categorie": "n.",
+        "pluriel": "makɔm"
+      },
+      {
+        "duala": "dikóm",
+        "categorie": "n.",
+        "contexte": "ami, partenaire"
+      }
+    ],
+    "amis": [
+      {
+        "duala": "makóm",
+        "categorie": "n.",
+        "contexte": "amis, partenaires"
+      }
+    ],
+    "amour": [
+      {
+        "duala": "ndólo",
+        "categorie": "nom"
+      }
+    ],
+    "amusement": [
+      {
+        "duala": "enenge",
+        "categorie": "n.",
+        "pluriel": "myenge",
+        "contexte": "l'amusement, le plaisir, le divertissement"
+      }
+    ],
+    "amuser": [
+      {
+        "duala": "kuma",
+        "categorie": "v.",
+        "contexte": "amuser, divertir"
+      }
+    ],
+    "an": [
+      {
+        "duala": "mbú",
+        "categorie": "nom"
+      }
+    ],
+    "ancêtre": [
+      {
+        "duala": "kɔ́kɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "ancêtres": [
+      {
+        "duala": "bedímo",
+        "categorie": "nom (pluriel de edímo)"
+      }
+    ],
+    "annonce": [
+      {
+        "duala": "dikálo",
+        "categorie": "n.",
+        "contexte": "l'annonce, l'avis, la proclamation, la publication"
+      }
+    ],
+    "annoncer": [
+      {
+        "duala": "bïse",
+        "categorie": "v.",
+        "contexte": "annoncer, faire savoir, communiquer, informer, révéler"
+      }
+    ],
+    "année": [
+      {
+        "duala": "mbu",
+        "categorie": "n.",
+        "pluriel": "mbu"
+      },
+      {
+        "duala": "mbú",
+        "categorie": "nom"
+      }
+    ],
+    "apercevoir": [
+      {
+        "duala": "ɛ́nɛ",
+        "categorie": "verbe"
+      }
+    ],
+    "appeler": [
+      {
+        "duala": "bele",
+        "categorie": "v."
+      },
+      {
+        "duala": "belá",
+        "categorie": "verbe"
+      }
+    ],
+    "apprendre": [
+      {
+        "duala": "okwa",
+        "categorie": "v."
+      },
+      {
+        "duala": "lee",
+        "categorie": "v.",
+        "contexte": "enseigner"
+      }
+    ],
+    "approuver": [
+      {
+        "duala": "bamse",
+        "categorie": "v.",
+        "contexte": "approuver, confirmer, ratifier"
+      }
+    ],
+    "arachide": [
+      {
+        "duala": "ŋgóndɛ",
+        "categorie": "nom"
+      }
+    ],
+    "araignée divinatoire": [
+      {
+        "duala": "ngámbí",
+        "categorie": "nom"
+      }
+    ],
+    "arbre": [
+      {
+        "duala": "bwele",
+        "categorie": "n.",
+        "pluriel": "myele"
+      }
+    ],
+    "argent": [
+      {
+        "duala": "moni",
+        "categorie": "n."
+      },
+      {
+        "duala": "silba",
+        "categorie": "n.",
+        "contexte": "métal"
+      }
+    ],
+    "arriver": [
+      {
+        "duala": "pɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "tungwa",
+        "categorie": "v.",
+        "contexte": "parvenir"
+      },
+      {
+        "duala": "fɔ́",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "yá",
+        "categorie": "verbe"
+      }
+    ],
+    "arriver à": [
+      {
+        "duala": "kwélea",
+        "categorie": "v.",
+        "contexte": "arriver à quelque chose, atteindre, tomber sur"
+      }
+    ],
+    "asseoir (s')": [
+      {
+        "duala": "ja",
+        "categorie": "v."
+      }
+    ],
+    "assister": [
+      {
+        "duala": "ɔ́ŋgwanɛ",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "óngwane",
+        "categorie": "v.",
+        "contexte": "assister, aider, secourir"
+      }
+    ],
+    "association": [
+      {
+        "duala": "mwemba",
+        "categorie": "n.",
+        "contexte": "l'association, la société, la communauté"
+      }
+    ],
+    "attacher": [
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "attacher, lier, ficeler"
+      }
+    ],
+    "atteindre": [
+      {
+        "duala": "kwélea",
+        "categorie": "v.",
+        "contexte": "atteindre quelque chose, tomber sur, arriver à quelque chose"
+      },
+      {
+        "duala": "kwéledi",
+        "categorie": "v.",
+        "contexte": "atteindre quelque chose, tomber sur, arriver à quelque chose"
+      }
+    ],
+    "attendre": [
+      {
+        "duala": "engele",
+        "categorie": "v."
+      }
+    ],
+    "au marché": [
+      {
+        "duala": "ó don",
+        "categorie": "loc.",
+        "contexte": "au marché"
+      }
+    ],
+    "au revoir": [
+      {
+        "duala": "Tika bwam",
+        "categorie": "loc."
+      }
+    ],
+    "au sujet de": [
+      {
+        "duala": "ónola",
+        "categorie": "loc. prép.",
+        "contexte": "au sujet de, à propos de"
+      }
+    ],
+    "aujourd'hui": [
+      {
+        "duala": "wɛngɛ",
+        "categorie": "adv."
+      },
+      {
+        "duala": "wéŋgɛ́",
+        "categorie": "adverbe"
+      }
+    ],
+    "auteur": [
+      {
+        "duala": "ebonde",
+        "categorie": "n.",
+        "pluriel": "bebonde",
+        "contexte": "un auteur"
+      }
+    ],
+    "auteurs": [
+      {
+        "duala": "bebonde",
+        "categorie": "n.",
+        "contexte": "des auteurs (pluriel de ebonde)"
+      }
+    ],
+    "autorisation": [
+      {
+        "duala": "wonja",
+        "categorie": "n.",
+        "contexte": "l'autorisation, l'accessibilité, l'accès"
+      }
+    ],
+    "autoriser": [
+      {
+        "duala": "bola",
+        "categorie": "v.",
+        "contexte": "autoriser, permettre"
+      }
+    ],
+    "autorité": [
+      {
+        "duala": "ngíña",
+        "categorie": "nom"
+      }
+    ],
+    "avion": [
+      {
+        "duala": "ma ngo",
+        "categorie": "n.",
+        "contexte": "l'avion"
+      }
+    ],
+    "avis": [
+      {
+        "duala": "dikálo",
+        "categorie": "n.",
+        "contexte": "l'avis, l'annonce, la proclamation, la publication"
+      }
+    ],
+    "avoir": [
+      {
+        "duala": "bɛnɛ",
+        "categorie": "v."
+      }
+    ],
+    "avoir recours à": [
+      {
+        "duala": "óngwane",
+        "categorie": "loc. v.",
+        "contexte": "avoir recours à quelque chose, aider"
+      }
+    ],
+    "baleine": [
+      {
+        "duala": "múdi",
+        "categorie": "nom",
+        "definition": "baleine",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      },
+      {
+        "duala": "wgi",
+        "categorie": "nom",
+        "definition": "baleine (seconde forme, graphie à vérifier)",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF",
+        "incertitude": "lecture OCR/typographique à contrôler"
+      }
+    ],
+    "banane": [
+      {
+        "duala": "dikube",
+        "categorie": "n.",
+        "pluriel": "makube",
+        "contexte": "banane douce"
+      },
+      {
+        "duala": "myɛlɛ",
+        "categorie": "n.",
+        "contexte": "plantain"
+      }
+    ],
+    "barbe": [
+      {
+        "duala": "sɛ̌dú",
+        "categorie": "n."
+      }
+    ],
+    "bateau": [
+      {
+        "duala": "bolo",
+        "categorie": "n.",
+        "pluriel": "myolo",
+        "contexte": "pirogue, embarcation"
+      },
+      {
+        "duala": "sitima",
+        "categorie": "n.",
+        "contexte": "navire à vapeur"
+      }
+    ],
+    "beau": [
+      {
+        "duala": "bwam",
+        "categorie": "adj."
+      },
+      {
+        "duala": "dolali",
+        "categorie": "adj."
+      },
+      {
+        "duala": "bwam",
+        "categorie": "nom / adjectif"
+      }
+    ],
+    "beaucoup": [
+      {
+        "duala": "bwambi",
+        "categorie": "adv."
+      },
+      {
+        "duala": "jita",
+        "categorie": "adv."
+      }
+    ],
+    "beaucoup d'années": [
+      {
+        "duala": "kokwa mbú",
+        "categorie": "loc. n.",
+        "contexte": "beaucoup d'années, des années"
+      }
+    ],
+    "bicyclette": [
+      {
+        "duala": "ma mundi",
+        "categorie": "n.",
+        "contexte": "la bicyclette, vélo"
+      }
+    ],
+    "bien": [
+      {
+        "duala": "bwam",
+        "categorie": "nom / adjectif"
+      }
+    ],
+    "blanc": [
+      {
+        "duala": "sangwa",
+        "categorie": "adj.",
+        "contexte": "être blanc/propre"
+      },
+      {
+        "duala": "mukala",
+        "categorie": "n.",
+        "pluriel": "bakala",
+        "contexte": "homme blanc / européen"
+      }
+    ],
+    "blouse": [
+      {
+        "duala": "a món",
+        "categorie": "n.",
+        "contexte": "la blouse"
+      }
+    ],
+    "boire": [
+      {
+        "duala": "nyɔ",
+        "categorie": "v."
+      }
+    ],
+    "bon": [
+      {
+        "duala": "bwam",
+        "categorie": "adj."
+      },
+      {
+        "duala": "bwam",
+        "categorie": "nom / adjectif"
+      }
+    ],
+    "bonheur": [
+      {
+        "duala": "mwɛ́ŋgɛ́",
+        "categorie": "nom"
+      }
+    ],
+    "bonjour": [
+      {
+        "duala": "Idiba",
+        "categorie": "interj.",
+        "contexte": "salutation du matin, avant midi"
+      },
+      {
+        "duala": "Idib'a bwam",
+        "categorie": "loc.",
+        "contexte": "bonjour (forme complète), réponse : Idib'a bwam / Na som"
+      }
+    ],
+    "bonne nuit": [
+      {
+        "duala": "Lala bwam",
+        "categorie": "loc."
+      }
+    ],
+    "bonsoir": [
+      {
+        "duala": "Bwam bwa ndolo",
+        "categorie": "loc.",
+        "contexte": "salutation du soir"
+      }
+    ],
+    "bonté": [
+      {
+        "duala": "bwam",
+        "categorie": "nom / adjectif"
+      }
+    ],
+    "bouche": [
+      {
+        "duala": "mudumbu",
+        "categorie": "n.",
+        "pluriel": "midumbu"
+      }
+    ],
+    "boucher": [
+      {
+        "duala": "díba",
+        "categorie": "verbe"
+      }
+    ],
+    "bras": [
+      {
+        "duala": "enama",
+        "categorie": "n."
+      }
+    ],
+    "broder": [
+      {
+        "duala": "máka",
+        "categorie": "v.",
+        "contexte": "broder, marquer, noter"
+      }
+    ],
+    "bâtir": [
+      {
+        "duala": "lɔ́ŋgɔ́",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "lónga",
+        "categorie": "v.",
+        "contexte": "bâtir, construire, édifier"
+      },
+      {
+        "duala": "lóngi",
+        "categorie": "v.",
+        "contexte": "bâtir, construire, édifier"
+      }
+    ],
+    "cacher": [
+      {
+        "duala": "wuta",
+        "categorie": "v."
+      }
+    ],
+    "case": [
+      {
+        "duala": "ndábo",
+        "categorie": "nom"
+      }
+    ],
+    "cendre": [
+      {
+        "duala": "dú",
+        "categorie": "nom"
+      }
+    ],
+    "cent": [
+      {
+        "duala": "eɓwéa",
+        "categorie": "num."
+      }
+    ],
+    "centime": [
+      {
+        "duala": "kápa",
+        "categorie": "n.",
+        "contexte": "le centime, la monnaie, le cuivre"
+      }
+    ],
+    "certains": [
+      {
+        "duala": "iwó",
+        "categorie": "dét. ind.",
+        "contexte": "certains, quelques, quelques-uns"
+      }
+    ],
+    "cerveau": [
+      {
+        "duala": "bɔ́ŋgɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "cervelle": [
+      {
+        "duala": "bɔ́ŋgɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "ces": [
+      {
+        "duala": "ma",
+        "categorie": "dét. dém.",
+        "contexte": "ces"
+      }
+    ],
+    "chanson": [
+      {
+        "duala": "mwemba",
+        "categorie": "nom"
+      }
+    ],
+    "chant": [
+      {
+        "duala": "mwemba",
+        "categorie": "nom"
+      }
+    ],
+    "chanter": [
+      {
+        "duala": "lɔngɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "jémba",
+        "categorie": "verbe"
+      }
+    ],
+    "chaque année": [
+      {
+        "duala": "mbú na mbú",
+        "categorie": "loc. adv.",
+        "contexte": "chaque année, tous les ans"
+      }
+    ],
+    "charité": [
+      {
+        "duala": "ndólo",
+        "categorie": "nom"
+      }
+    ],
+    "chasser": [
+      {
+        "duala": "jángwa",
+        "categorie": "verbe"
+      }
+    ],
+    "chaud": [
+      {
+        "duala": "weya",
+        "categorie": "n./adj.",
+        "contexte": "chaleur, feu"
+      }
+    ],
+    "chef": [
+      {
+        "duala": "mulopo",
+        "categorie": "n.",
+        "contexte": "le chef, la tête, la chose principale"
+      },
+      {
+        "duala": "mwanedi",
+        "categorie": "n.",
+        "contexte": "chef, leader"
+      }
+    ],
+    "chemin": [
+      {
+        "duala": "ngea",
+        "categorie": "n.",
+        "pluriel": "ngea"
+      }
+    ],
+    "chercher": [
+      {
+        "duala": "pula",
+        "categorie": "v."
+      },
+      {
+        "duala": "wasa",
+        "categorie": "v."
+      }
+    ],
+    "cheval": [
+      {
+        "duala": "wɔsi",
+        "categorie": "n."
+      }
+    ],
+    "cheveu": [
+      {
+        "duala": "ńɔ̌",
+        "categorie": "n."
+      }
+    ],
+    "chien": [
+      {
+        "duala": "mbwa",
+        "categorie": "n.",
+        "pluriel": "mbwa"
+      }
+    ],
+    "choisir": [
+      {
+        "duala": "pepa",
+        "categorie": "v.",
+        "contexte": "choisir, préférer"
+      }
+    ],
+    "chose": [
+      {
+        "duala": "yoma",
+        "categorie": "n.",
+        "pluriel": "bema"
+      }
+    ],
+    "ciel": [
+      {
+        "duala": "mɔny",
+        "categorie": "n."
+      },
+      {
+        "duala": "Lóba",
+        "categorie": "nom"
+      }
+    ],
+    "cil": [
+      {
+        "duala": "ńɔ̌'a dísɔ",
+        "categorie": "n."
+      }
+    ],
+    "cinq": [
+      {
+        "duala": "ɓétánu",
+        "categorie": "num."
+      }
+    ],
+    "clan": [
+      {
+        "duala": "bona",
+        "categorie": "n.",
+        "contexte": "le clan, la famille, les membres"
+      }
+    ],
+    "comme si": [
+      {
+        "duala": "mambo bíana",
+        "categorie": "loc. conj.",
+        "contexte": "comme si"
+      }
+    ],
+    "commencer": [
+      {
+        "duala": "botea",
+        "categorie": "v."
+      }
+    ],
+    "communauté": [
+      {
+        "duala": "mwemba",
+        "categorie": "n.",
+        "contexte": "la communauté, l'association, la société"
+      }
+    ],
+    "communiquer": [
+      {
+        "duala": "bïse",
+        "categorie": "v.",
+        "contexte": "communiquer, annoncer, informer"
+      }
+    ],
+    "commémoration": [
+      {
+        "duala": "jongele",
+        "categorie": "n.",
+        "contexte": "la commémoration, le souvenir, la pensée"
+      }
+    ],
+    "comparer": [
+      {
+        "duala": "pembisane",
+        "categorie": "v.",
+        "contexte": "comparer, concourir, faire un concours"
+      }
+    ],
+    "comprendre": [
+      {
+        "duala": "sengane",
+        "categorie": "v."
+      },
+      {
+        "duala": "bia",
+        "categorie": "v.",
+        "contexte": "savoir"
+      }
+    ],
+    "compte": [
+      {
+        "duala": "nongo",
+        "categorie": "n.",
+        "contexte": "compte, inventaire"
+      }
+    ],
+    "compter": [
+      {
+        "duala": "lánga",
+        "categorie": "verbe"
+      }
+    ],
+    "comptes": [
+      {
+        "duala": "nongo",
+        "categorie": "n.",
+        "contexte": "comptes, inventaire"
+      }
+    ],
+    "compétition": [
+      {
+        "duala": "penda",
+        "categorie": "n.",
+        "contexte": "la compétition, le concours, le doute, le pari"
+      }
+    ],
+    "concourir": [
+      {
+        "duala": "pembisane",
+        "categorie": "v.",
+        "contexte": "concourir, faire un concours, comparer"
+      }
+    ],
+    "concours": [
+      {
+        "duala": "penda",
+        "categorie": "n.",
+        "contexte": "le concours, la compétition, le doute, le pari"
+      },
+      {
+        "duala": "pembisane",
+        "categorie": "n.",
+        "contexte": "faire un concours, concourir"
+      }
+    ],
+    "condamnation": [
+      {
+        "duala": "bekókísédí",
+        "categorie": "n.",
+        "contexte": "la condamnation, la punition, l'amende"
+      }
+    ],
+    "conduite": [
+      {
+        "duala": "bedíédí",
+        "categorie": "n.",
+        "contexte": "la conduite, conduct, l'accompagnement, la manière de diriger"
+      }
+    ],
+    "confirmer": [
+      {
+        "duala": "bamse",
+        "categorie": "v.",
+        "contexte": "confirmer, approuver, ratifier"
+      }
+    ],
+    "connaître": [
+      {
+        "duala": "bia",
+        "categorie": "v."
+      }
+    ],
+    "connecter": [
+      {
+        "duala": "kámba",
+        "categorie": "v.",
+        "contexte": "connecter, se connecter, nouer"
+      }
+    ],
+    "connecté": [
+      {
+        "duala": "kámba",
+        "categorie": "adj.",
+        "contexte": "connecté"
+      }
+    ],
+    "connexion": [
+      {
+        "duala": "kámba",
+        "categorie": "n.",
+        "contexte": "connexion, se connecter"
+      }
+    ],
+    "conserver": [
+      {
+        "duala": "nengele",
+        "categorie": "v.",
+        "contexte": "conserver pour quelque chose, garder, poser sur quelque chose"
+      }
+    ],
+    "consommer": [
+      {
+        "duala": "dá",
+        "categorie": "verbe"
+      }
+    ],
+    "construire": [
+      {
+        "duala": "lɔ́ŋgɔ́",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "lónga",
+        "categorie": "v.",
+        "contexte": "construire, bâtir, édifier"
+      },
+      {
+        "duala": "lóngi",
+        "categorie": "v.",
+        "contexte": "construire, bâtir, édifier"
+      }
+    ],
+    "controverse": [
+      {
+        "duala": "bwambo",
+        "categorie": "n.",
+        "contexte": "la controverse, la palabre, le procès"
+      }
+    ],
+    "conversation": [
+      {
+        "duala": "ekwali",
+        "categorie": "nom"
+      }
+    ],
+    "converser": [
+      {
+        "duala": "kwalá",
+        "categorie": "verbe"
+      }
+    ],
+    "corps": [
+      {
+        "duala": "nyolo",
+        "categorie": "n.",
+        "pluriel": "nyolo"
+      },
+      {
+        "duala": "nyólo",
+        "categorie": "nom"
+      }
+    ],
+    "correction": [
+      {
+        "duala": "bekókísédí",
+        "categorie": "n.",
+        "contexte": "la correction, la punition, la condamnation, l'amende"
+      },
+      {
+        "duala": "mpongulan",
+        "categorie": "n.",
+        "contexte": "la correction, la rectification, l'amendement"
+      }
+    ],
+    "cotisation": [
+      {
+        "duala": "njangí",
+        "categorie": "n.",
+        "contexte": "la cotisation, la tontine, l'impôt"
+      }
+    ],
+    "cotiser": [
+      {
+        "duala": "sanga",
+        "categorie": "v.",
+        "contexte": "cotiser, payer"
+      }
+    ],
+    "cou": [
+      {
+        "duala": "ńíngo",
+        "categorie": "n."
+      }
+    ],
+    "couleur": [
+      {
+        "duala": "musono",
+        "categorie": "n.",
+        "pluriel": "di musono",
+        "contexte": "la couleur"
+      }
+    ],
+    "couleurs": [
+      {
+        "duala": "di musono",
+        "categorie": "n.",
+        "contexte": "les couleurs (pluriel de musono)"
+      }
+    ],
+    "couper": [
+      {
+        "duala": "kɛ",
+        "categorie": "v."
+      }
+    ],
+    "courage": [
+      {
+        "duala": "muléma",
+        "categorie": "nom"
+      }
+    ],
+    "courir": [
+      {
+        "duala": "nyaka",
+        "categorie": "v.",
+        "contexte": "courir vite"
+      },
+      {
+        "duala": "mila",
+        "categorie": "v."
+      }
+    ],
+    "couvrir": [
+      {
+        "duala": "díba",
+        "categorie": "verbe"
+      }
+    ],
+    "crier": [
+      {
+        "duala": "tóŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "créer": [
+      {
+        "duala": "weka",
+        "categorie": "v.",
+        "contexte": "créer, inventer, fabriquer"
+      },
+      {
+        "duala": "bonda",
+        "categorie": "v.",
+        "contexte": "créer, former, forger"
+      }
+    ],
+    "cuir": [
+      {
+        "duala": "eyobo",
+        "categorie": "nom"
+      }
+    ],
+    "cuisse": [
+      {
+        "duala": "dibɛ̌bɛ̌",
+        "categorie": "n."
+      }
+    ],
+    "cuivre": [
+      {
+        "duala": "kápa",
+        "categorie": "n.",
+        "contexte": "le cuivre, le centime, la monnaie"
+      }
+    ],
+    "cœur": [
+      {
+        "duala": "muléma",
+        "categorie": "n.",
+        "pluriel": "miléma"
+      }
+    ],
+    "dans": [
+      {
+        "duala": "á",
+        "categorie": "préposition"
+      },
+      {
+        "duala": "ó",
+        "categorie": "prép.",
+        "contexte": "dans, à"
+      }
+    ],
+    "dans le but de": [
+      {
+        "duala": "ó",
+        "categorie": "loc. prép.",
+        "contexte": "dans le but de, pour, l'objectif"
+      }
+    ],
+    "date": [
+      {
+        "duala": "búna",
+        "categorie": "n.",
+        "contexte": "la date"
+      }
+    ],
+    "dates": [
+      {
+        "duala": "búna",
+        "categorie": "n.",
+        "contexte": "les dates"
+      }
+    ],
+    "demain": [
+      {
+        "duala": "kiele",
+        "categorie": "adv."
+      }
+    ],
+    "demander": [
+      {
+        "duala": "baise",
+        "categorie": "v.",
+        "contexte": "interroger"
+      },
+      {
+        "duala": "ane",
+        "categorie": "v.",
+        "contexte": "réclamer"
+      }
+    ],
+    "demeurer": [
+      {
+        "duala": "jane",
+        "categorie": "v.",
+        "contexte": "demeurer, rester, se connecter"
+      }
+    ],
+    "dent": [
+      {
+        "duala": "disɔnga",
+        "categorie": "n.",
+        "pluriel": "masɔnga"
+      }
+    ],
+    "des années": [
+      {
+        "duala": "kokwa mbú",
+        "categorie": "loc. n.",
+        "contexte": "des années, beaucoup d'années"
+      }
+    ],
+    "descendre": [
+      {
+        "duala": "siba",
+        "categorie": "v."
+      }
+    ],
+    "dessiner": [
+      {
+        "duala": "tíla",
+        "categorie": "verbe"
+      }
+    ],
+    "dette": [
+      {
+        "duala": "etom",
+        "categorie": "n.",
+        "contexte": "la dette, l'obligation, le devoir"
+      }
+    ],
+    "deuil": [
+      {
+        "duala": "kwédi",
+        "categorie": "n.",
+        "contexte": "le deuil, un grand événement, tomber"
+      }
+    ],
+    "deux": [
+      {
+        "duala": "ɓébǎ",
+        "categorie": "num."
+      }
+    ],
+    "devenir": [
+      {
+        "duala": "bá",
+        "categorie": "verbe"
+      }
+    ],
+    "deviner": [
+      {
+        "duala": "tama",
+        "categorie": "v.",
+        "contexte": "deviner, trouver, toucher"
+      },
+      {
+        "duala": "tam",
+        "categorie": "v.",
+        "contexte": "deviner, trouver, toucher"
+      }
+    ],
+    "devoir": [
+      {
+        "duala": "etom",
+        "categorie": "n.",
+        "contexte": "le devoir, l'obligation, la dette"
+      }
+    ],
+    "dieu": [
+      {
+        "duala": "Loba",
+        "categorie": "n."
+      },
+      {
+        "duala": "Lóba",
+        "categorie": "nom"
+      }
+    ],
+    "dire": [
+      {
+        "duala": "kwalane",
+        "categorie": "v."
+      },
+      {
+        "duala": "lɔngɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "kwalá",
+        "categorie": "verbe"
+      }
+    ],
+    "diriger": [
+      {
+        "duala": "yuele",
+        "categorie": "v.",
+        "contexte": "diriger, guider, piloter"
+      }
+    ],
+    "discours": [
+      {
+        "duala": "ekwali",
+        "categorie": "nom"
+      }
+    ],
+    "distribution": [
+      {
+        "duala": "musebako",
+        "categorie": "n.",
+        "contexte": "la distribution, le partage"
+      }
+    ],
+    "divertir": [
+      {
+        "duala": "kuma",
+        "categorie": "v.",
+        "contexte": "divertir, amuser"
+      }
+    ],
+    "divertissement": [
+      {
+        "duala": "enenge",
+        "categorie": "n.",
+        "pluriel": "myenge",
+        "contexte": "le divertissement, le plaisir, l'amusement"
+      }
+    ],
+    "divertissements": [
+      {
+        "duala": "myenge",
+        "categorie": "n.",
+        "contexte": "les divertissements (pluriel de enenge)"
+      }
+    ],
+    "divination": [
+      {
+        "duala": "ngámbí",
+        "categorie": "nom"
+      }
+    ],
+    "dix": [
+      {
+        "duala": "ɗôm",
+        "categorie": "num."
+      }
+    ],
+    "doigt": [
+      {
+        "duala": "muné",
+        "categorie": "n."
+      }
+    ],
+    "donner": [
+      {
+        "duala": "bola",
+        "categorie": "v."
+      }
+    ],
+    "dormir": [
+      {
+        "duala": "nanga",
+        "categorie": "v.",
+        "contexte": "se coucher"
+      },
+      {
+        "duala": "iyɔ",
+        "categorie": "n.",
+        "contexte": "sommeil"
+      }
+    ],
+    "dos": [
+      {
+        "duala": "mɔ̌ngɔ̌",
+        "categorie": "n."
+      }
+    ],
+    "doute": [
+      {
+        "duala": "penda",
+        "categorie": "n.",
+        "contexte": "le doute, le pari, le concours, la compétition"
+      }
+    ],
+    "durable": [
+      {
+        "duala": "nakisane",
+        "categorie": "adj.",
+        "contexte": "durable, de qualité durable"
+      }
+    ],
+    "débarcadère": [
+      {
+        "duala": "dibó",
+        "categorie": "nom"
+      }
+    ],
+    "déposer": [
+      {
+        "duala": "nenge",
+        "categorie": "v.",
+        "contexte": "déposer, placer, garder, mettre"
+      }
+    ],
+    "désirer": [
+      {
+        "duala": "síŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "eau": [
+      {
+        "duala": "madiba",
+        "categorie": "n."
+      },
+      {
+        "duala": "madíbá",
+        "categorie": "nom"
+      }
+    ],
+    "effacer": [
+      {
+        "duala": "ímea",
+        "categorie": "v.",
+        "contexte": "effacer, supprimer, jeter"
+      }
+    ],
+    "elle": [
+      {
+        "duala": "a",
+        "categorie": "pronom"
+      },
+      {
+        "duala": "yé",
+        "categorie": "verbe / pronom"
+      }
+    ],
+    "emballer": [
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "emballer, ficeler, attacher"
+      }
+    ],
+    "embarcation": [
+      {
+        "duala": "bóló",
+        "categorie": "nom"
+      }
+    ],
+    "emplacement": [
+      {
+        "duala": "epólo",
+        "categorie": "n.",
+        "contexte": "l'emplacement, la place, l'espace, le rang"
+      }
+    ],
+    "emploi": [
+      {
+        "duala": "ébóló",
+        "categorie": "nom"
+      }
+    ],
+    "en raison de": [
+      {
+        "duala": "ónola",
+        "categorie": "loc. prép.",
+        "contexte": "en raison de, à cause de"
+      }
+    ],
+    "enchaîner": [
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "enchaîner, lier, attacher"
+      }
+    ],
+    "enfant": [
+      {
+        "duala": "muna",
+        "categorie": "n.",
+        "pluriel": "bana"
+      },
+      {
+        "duala": "múna",
+        "categorie": "nom"
+      }
+    ],
+    "enfanter": [
+      {
+        "duala": "yá",
+        "categorie": "verbe"
+      }
+    ],
+    "enseigner": [
+      {
+        "duala": "léele",
+        "categorie": "v.",
+        "contexte": "enseigner, montrer, témoigner quelque chose"
+      }
+    ],
+    "ensemble": [
+      {
+        "duala": "dikoke-dikoke",
+        "categorie": "adv.",
+        "contexte": "ensemble, sans exception"
+      },
+      {
+        "duala": "biso bése",
+        "categorie": "loc.",
+        "contexte": "ensemble, sans exception"
+      }
+    ],
+    "ensuite": [
+      {
+        "duala": "denge",
+        "categorie": "adv.",
+        "contexte": "ensuite, alors, puis"
+      }
+    ],
+    "entasser": [
+      {
+        "duala": "onge",
+        "categorie": "v.",
+        "contexte": "entasser, accumuler, remplir"
+      }
+    ],
+    "entendre": [
+      {
+        "duala": "senga",
+        "categorie": "v."
+      }
+    ],
+    "entrer": [
+      {
+        "duala": "ingea",
+        "categorie": "v."
+      }
+    ],
+    "envoyer": [
+      {
+        "duala": "loma",
+        "categorie": "v."
+      },
+      {
+        "duala": "lée",
+        "categorie": "v.",
+        "contexte": "envoyer"
+      }
+    ],
+    "envoyer un message": [
+      {
+        "duala": "lée mwendi",
+        "categorie": "loc. v.",
+        "contexte": "envoyer un message"
+      }
+    ],
+    "espace": [
+      {
+        "duala": "epólo",
+        "categorie": "n.",
+        "contexte": "l'espace, la place, l'emplacement, le rang"
+      }
+    ],
+    "esprit": [
+      {
+        "duala": "edímo",
+        "categorie": "nom"
+      },
+      {
+        "duala": "mulokomedi",
+        "categorie": "n.",
+        "contexte": "l'esprit, l'esprit paisible, l'esprit doux"
+      }
+    ],
+    "esprit doux": [
+      {
+        "duala": "mulokomedi",
+        "categorie": "loc. n.",
+        "contexte": "l'esprit doux, l'esprit paisible, l'esprit"
+      }
+    ],
+    "esprit paisible": [
+      {
+        "duala": "mulokomedi",
+        "categorie": "loc. n.",
+        "contexte": "l'esprit paisible, l'esprit doux, l'esprit"
+      }
+    ],
+    "esprits": [
+      {
+        "duala": "bedímo",
+        "categorie": "nom (pluriel de edímo)"
+      }
+    ],
+    "et": [
+      {
+        "duala": "ndé",
+        "categorie": "conj.",
+        "contexte": "et"
+      },
+      {
+        "duala": "na",
+        "categorie": "prép.",
+        "contexte": "avec, et"
+      }
+    ],
+    "existence": [
+      {
+        "duala": "be",
+        "categorie": "n.",
+        "contexte": "l'existence, l'être, la nature"
+      }
+    ],
+    "fabriquer": [
+      {
+        "duala": "weka",
+        "categorie": "v.",
+        "contexte": "fabriquer, créer, inventer"
+      }
+    ],
+    "faire": [
+      {
+        "duala": "bolise",
+        "categorie": "v.",
+        "contexte": "faire"
+      },
+      {
+        "duala": "bolisabe",
+        "categorie": "v.",
+        "contexte": "faire"
+      },
+      {
+        "duala": "moto",
+        "categorie": "v.",
+        "contexte": "faire"
+      }
+    ],
+    "faire construire": [
+      {
+        "duala": "lóngise",
+        "categorie": "loc. v.",
+        "contexte": "faire construire"
+      }
+    ],
+    "faire savoir": [
+      {
+        "duala": "bïse",
+        "categorie": "loc. v.",
+        "contexte": "faire savoir, annoncer, communiquer, informer, révéler"
+      }
+    ],
+    "faire tourner": [
+      {
+        "duala": "yuele",
+        "categorie": "loc. v.",
+        "contexte": "faire tourner, guider, diriger, piloter"
+      }
+    ],
+    "faire un discours": [
+      {
+        "duala": "bwambo",
+        "categorie": "loc. v.",
+        "contexte": "faire un discours, la palabre, le procès"
+      }
+    ],
+    "faire un inventaire": [
+      {
+        "duala": "nongo",
+        "categorie": "loc. v.",
+        "contexte": "faire un inventaire, compter"
+      }
+    ],
+    "famille": [
+      {
+        "duala": "bona",
+        "categorie": "n.",
+        "contexte": "la famille, le clan, les membres"
+      }
+    ],
+    "fantôme": [
+      {
+        "duala": "edímo",
+        "categorie": "nom"
+      }
+    ],
+    "femme": [
+      {
+        "duala": "muto",
+        "categorie": "n.",
+        "pluriel": "bito"
+      },
+      {
+        "duala": "míŋga",
+        "categorie": "nom"
+      },
+      {
+        "duala": "múto",
+        "categorie": "n.",
+        "contexte": "femme"
+      }
+    ],
+    "fermer": [
+      {
+        "duala": "díba",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "fermer, attacher, lier"
+      }
+    ],
+    "fesse": [
+      {
+        "duala": "dikandí",
+        "categorie": "n."
+      }
+    ],
+    "feu": [
+      {
+        "duala": "weya",
+        "categorie": "n."
+      }
+    ],
+    "feuille": [
+      {
+        "duala": "mapapá",
+        "categorie": "n.",
+        "pluriel": "dipapá",
+        "contexte": "la feuille, la page"
+      }
+    ],
+    "feuilles": [
+      {
+        "duala": "dipapá",
+        "categorie": "n.",
+        "contexte": "les feuilles, les pages (pluriel de mapapá)"
+      }
+    ],
+    "ficeler": [
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "ficeler, attacher, lier"
+      }
+    ],
+    "fille": [
+      {
+        "duala": "múna",
+        "categorie": "nom"
+      }
+    ],
+    "fils": [
+      {
+        "duala": "muna mome",
+        "categorie": "n."
+      },
+      {
+        "duala": "múna",
+        "categorie": "nom"
+      }
+    ],
+    "finir": [
+      {
+        "duala": "bɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "bɔlɛ",
+        "categorie": "v.",
+        "contexte": "achever"
+      }
+    ],
+    "firmament": [
+      {
+        "duala": "Lóba",
+        "categorie": "nom"
+      }
+    ],
+    "fleuve": [
+      {
+        "duala": "mɔnjɔ",
+        "categorie": "n."
+      },
+      {
+        "duala": "wuri",
+        "categorie": "n.",
+        "contexte": "fleuve Wouri"
+      },
+      {
+        "duala": "madíbá",
+        "categorie": "nom"
+      }
+    ],
+    "forger": [
+      {
+        "duala": "bonda",
+        "categorie": "v.",
+        "contexte": "forger, former, créer"
+      }
+    ],
+    "former": [
+      {
+        "duala": "bonda",
+        "categorie": "v.",
+        "contexte": "former, créer, forger"
+      }
+    ],
+    "foyer": [
+      {
+        "duala": "mbóa",
+        "categorie": "nom"
+      }
+    ],
+    "franchir": [
+      {
+        "duala": "kata",
+        "categorie": "v.",
+        "contexte": "franchir, traverser"
+      },
+      {
+        "duala": "katí",
+        "categorie": "v.",
+        "contexte": "franchir, traverser"
+      }
+    ],
+    "froid": [
+      {
+        "duala": "musɛlɛ",
+        "categorie": "n."
+      }
+    ],
+    "fête": [
+      {
+        "duala": "ngando",
+        "categorie": "n.",
+        "contexte": "fête, danse, célébration (terme général)"
+      },
+      {
+        "duala": "Ngondo",
+        "categorie": "n.",
+        "contexte": "fête traditionnelle annuelle majeure du peuple Sawa"
+      }
+    ],
+    "fête traditionnelle duala": [
+      {
+        "duala": "ngɔ́ndɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "garder": [
+      {
+        "duala": "nenge",
+        "categorie": "v.",
+        "contexte": "garder, déposer, placer, mettre"
+      },
+      {
+        "duala": "nengele",
+        "categorie": "v.",
+        "contexte": "garder, conserver pour quelque chose"
+      },
+      {
+        "duala": "jan",
+        "categorie": "v.",
+        "contexte": "garder, sauvegarder, conserver"
+      }
+    ],
+    "gens": [
+      {
+        "duala": "bona",
+        "categorie": "n.",
+        "contexte": "les gens de, les membres, la famille, le clan"
+      }
+    ],
+    "grand": [
+      {
+        "duala": "ndɛnɛ",
+        "categorie": "adj."
+      },
+      {
+        "duala": "kola",
+        "categorie": "v.",
+        "contexte": "être grand"
+      }
+    ],
+    "grand bruit": [
+      {
+        "duala": "tum",
+        "categorie": "n.",
+        "contexte": "un grand bruit, une très grande chose, un grand événement"
+      }
+    ],
+    "grand événement": [
+      {
+        "duala": "tum",
+        "categorie": "n.",
+        "contexte": "une très grande chose, un grand événement, un grand bruit"
+      },
+      {
+        "duala": "kwédi",
+        "categorie": "n.",
+        "contexte": "un grand événement, le deuil, tomber"
+      }
+    ],
+    "grand-parent": [
+      {
+        "duala": "kɔ́kɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "grappiller": [
+      {
+        "duala": "kokwa",
+        "categorie": "v.",
+        "contexte": "grappiller, ramasser, accumuler"
+      },
+      {
+        "duala": "kokwo",
+        "categorie": "v.",
+        "contexte": "grappiller, ramasser, accumuler"
+      }
+    ],
+    "groupe": [
+      {
+        "duala": "dibéle",
+        "categorie": "n.",
+        "contexte": "un groupe"
+      }
+    ],
+    "groupes": [
+      {
+        "duala": "mabéle",
+        "categorie": "n.",
+        "contexte": "des groupes"
+      }
+    ],
+    "guider": [
+      {
+        "duala": "yuele",
+        "categorie": "v.",
+        "contexte": "guider, diriger, piloter"
+      }
+    ],
+    "génie": [
+      {
+        "duala": "edímo",
+        "categorie": "nom"
+      }
+    ],
+    "habile": [
+      {
+        "duala": "diyeke",
+        "categorie": "adj.",
+        "definition": "habile",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "habileté": [
+      {
+        "duala": "jángwa",
+        "categorie": "nom",
+        "definition": "habileté",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      },
+      {
+        "duala": "wedi",
+        "categorie": "nom",
+        "definition": "habileté (graphie à vérifier)",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF",
+        "incertitude": "diacritiques de la seconde forme à confirmer"
+      }
+    ],
+    "habillement": [
+      {
+        "duala": "ebedi",
+        "categorie": "nom",
+        "definition": "habillement",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "habiller": [
+      {
+        "duala": "bótise",
+        "categorie": "v.",
+        "definition": "habiller",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "habit": [
+      {
+        "duala": "mbóti",
+        "categorie": "nom",
+        "definition": "habit, vêtement",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "habitation": [
+      {
+        "duala": "ndábo",
+        "categorie": "nom"
+      },
+      {
+        "duala": "bejei",
+        "categorie": "nom",
+        "definition": "habitation",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      },
+      {
+        "duala": "boja",
+        "categorie": "nom",
+        "definition": "habitation",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "habiter": [
+      {
+        "duala": "ja",
+        "categorie": "v.",
+        "definition": "habiter",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "habitude": [
+      {
+        "duala": "edemo",
+        "categorie": "nom",
+        "definition": "habitude",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "haine": [
+      {
+        "duala": "dibena",
+        "categorie": "nom",
+        "definition": "haine",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      },
+      {
+        "duala": "bosínga",
+        "categorie": "nom",
+        "definition": "haine (variante/équivalent)",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "hameçon": [
+      {
+        "duala": "ekwen",
+        "categorie": "nom",
+        "definition": "hameçon",
+        "page_pdf": 620,
+        "page_imprimee": 598,
+        "source": "PDF"
+      }
+    ],
+    "hanche": [
+      {
+        "duala": "edué",
+        "categorie": "n."
+      }
+    ],
+    "hauteur": [
+      {
+        "duala": "njanjo",
+        "categorie": "n.",
+        "contexte": "la hauteur, la largeur"
+      }
+    ],
+    "haïr": [
+      {
+        "duala": "síŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "heure": [
+      {
+        "duala": "pónda",
+        "categorie": "nom"
+      }
+    ],
+    "hier": [
+      {
+        "duala": "kiele",
+        "categorie": "adv.",
+        "contexte": "le contexte temporel distingue hier et demain"
+      }
+    ],
+    "histoire": [
+      {
+        "duala": "myangó",
+        "categorie": "n.",
+        "contexte": "l'histoire, histoire"
+      }
+    ],
+    "homme": [
+      {
+        "duala": "moto",
+        "categorie": "n.",
+        "pluriel": "bato",
+        "contexte": "être humain"
+      },
+      {
+        "duala": "mome",
+        "categorie": "n.",
+        "pluriel": "bome",
+        "contexte": "mâle, époux"
+      },
+      {
+        "duala": "móto",
+        "categorie": "nom"
+      },
+      {
+        "duala": "móme",
+        "categorie": "n.",
+        "contexte": "homme, mâle"
+      }
+    ],
+    "huit": [
+      {
+        "duala": "lɔmbi",
+        "categorie": "num."
+      }
+    ],
+    "hymne": [
+      {
+        "duala": "mwemba",
+        "categorie": "nom"
+      }
+    ],
+    "hôte": [
+      {
+        "duala": "mwen",
+        "categorie": "n.",
+        "pluriel": "ben",
+        "contexte": "l'hôte, le visiteur, l'étranger"
+      }
+    ],
+    "ici": [
+      {
+        "duala": "wá",
+        "categorie": "adverbe / pronom"
+      }
+    ],
+    "idée": [
+      {
+        "duala": "jongele",
+        "categorie": "n.",
+        "contexte": "l'idée, la pensée, l'opinion, le souvenir"
+      }
+    ],
+    "il": [
+      {
+        "duala": "a",
+        "categorie": "pronom"
+      }
+    ],
+    "ils": [
+      {
+        "duala": "má",
+        "categorie": "pronom",
+        "contexte": "ils, elles"
+      }
+    ],
+    "image": [
+      {
+        "duala": "edíngédinge",
+        "categorie": "n.",
+        "contexte": "l'image, l'ombre, le tableau, la photo"
+      }
+    ],
+    "impôt": [
+      {
+        "duala": "njangí",
+        "categorie": "n.",
+        "contexte": "l'impôt, payer l'impôt, la cotisation"
+      }
+    ],
+    "informer": [
+      {
+        "duala": "bïse",
+        "categorie": "v.",
+        "contexte": "informer, faire savoir, annoncer"
+      }
+    ],
+    "inscrire": [
+      {
+        "duala": "tíla",
+        "categorie": "verbe"
+      }
+    ],
+    "intelligence": [
+      {
+        "duala": "bɔ́ŋgɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "inventaire": [
+      {
+        "duala": "nongo",
+        "categorie": "n.",
+        "contexte": "faire un inventaire, compte"
+      }
+    ],
+    "inventer": [
+      {
+        "duala": "weka",
+        "categorie": "v.",
+        "contexte": "inventer, créer, fabriquer"
+      }
+    ],
+    "inviter": [
+      {
+        "duala": "belá",
+        "categorie": "verbe"
+      }
+    ],
+    "jambe": [
+      {
+        "duala": "mukala",
+        "categorie": "n."
+      }
+    ],
+    "je": [
+      {
+        "duala": "mba",
+        "categorie": "pronom"
+      }
+    ],
+    "je vais bien": [
+      {
+        "duala": "Na nde bwam",
+        "categorie": "loc."
+      }
+    ],
+    "jeter": [
+      {
+        "duala": "ímea",
+        "categorie": "v.",
+        "contexte": "jeter, lancer, supprimer"
+      }
+    ],
+    "jeune fille": [
+      {
+        "duala": "ngɔ́ndɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "joie": [
+      {
+        "duala": "mwɛ́ŋgɛ́",
+        "categorie": "nom"
+      }
+    ],
+    "joue": [
+      {
+        "duala": "láma",
+        "categorie": "n."
+      }
+    ],
+    "jouer d'un instrument": [
+      {
+        "duala": "tóŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "jour": [
+      {
+        "duala": "bunya",
+        "categorie": "n.",
+        "pluriel": "minya"
+      }
+    ],
+    "jupe": [
+      {
+        "duala": "a wáse",
+        "categorie": "n.",
+        "contexte": "la jupe"
+      }
+    ],
+    "lancer": [
+      {
+        "duala": "ímea",
+        "categorie": "v.",
+        "contexte": "lancer, jeter, supprimer"
+      }
+    ],
+    "langage": [
+      {
+        "duala": "bwambo",
+        "categorie": "nom"
+      }
+    ],
+    "langue": [
+      {
+        "duala": "bwambo",
+        "categorie": "n.",
+        "pluriel": "myambo",
+        "contexte": "idiome, parole"
+      },
+      {
+        "duala": "eyɛmɛ",
+        "categorie": "n.",
+        "pluriel": "beyɛmɛ",
+        "contexte": "organe"
+      }
+    ],
+    "large": [
+      {
+        "duala": "múnja",
+        "categorie": "nom"
+      }
+    ],
+    "largeur": [
+      {
+        "duala": "njanjo",
+        "categorie": "n.",
+        "contexte": "la largeur, la hauteur"
+      }
+    ],
+    "laver": [
+      {
+        "duala": "oa",
+        "categorie": "v.",
+        "contexte": "laver le corps/linge"
+      }
+    ],
+    "leader": [
+      {
+        "duala": "mwanedi",
+        "categorie": "n.",
+        "contexte": "leader, chef"
+      }
+    ],
+    "lettre": [
+      {
+        "duala": "kaláti",
+        "categorie": "nom"
+      }
+    ],
+    "leur": [
+      {
+        "duala": "mabu",
+        "categorie": "dét. poss."
+      }
+    ],
+    "leurs": [
+      {
+        "duala": "mabu",
+        "categorie": "dét. poss."
+      }
+    ],
+    "liberté": [
+      {
+        "duala": "bola",
+        "categorie": "n.",
+        "contexte": "la liberté"
+      }
+    ],
+    "libre": [
+      {
+        "duala": "wonja",
+        "categorie": "adj.",
+        "contexte": "libre"
+      }
+    ],
+    "librement": [
+      {
+        "duala": "wonja ba",
+        "categorie": "adv.",
+        "contexte": "librement"
+      }
+    ],
+    "lien": [
+      {
+        "duala": "jatingane",
+        "categorie": "n.",
+        "pluriel": "bi jatingane",
+        "contexte": "le lien"
+      }
+    ],
+    "liens": [
+      {
+        "duala": "bi jatingane",
+        "categorie": "n.",
+        "contexte": "les liens (pluriel de jatingane)"
+      }
+    ],
+    "lier": [
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "lier, relier, attacher, ficeler, fermer, emballer, enchaîner"
+      },
+      {
+        "duala": "kámba",
+        "categorie": "v.",
+        "contexte": "lier, nouer, connecter"
+      }
+    ],
+    "lire": [
+      {
+        "duala": "langa",
+        "categorie": "v."
+      },
+      {
+        "duala": "lánga",
+        "categorie": "verbe"
+      }
+    ],
+    "livre": [
+      {
+        "duala": "kaláti",
+        "categorie": "nom"
+      }
+    ],
+    "lui": [
+      {
+        "duala": "yé",
+        "categorie": "verbe / pronom"
+      }
+    ],
+    "lune": [
+      {
+        "duala": "módi",
+        "categorie": "nom"
+      }
+    ],
+    "là": [
+      {
+        "duala": "wá",
+        "categorie": "adverbe / pronom"
+      }
+    ],
+    "lèvre": [
+      {
+        "duala": "epopo",
+        "categorie": "n."
+      }
+    ],
+    "mail": [
+      {
+        "duala": "médi",
+        "categorie": "n.",
+        "contexte": "mail, le paquebot"
+      }
+    ],
+    "main": [
+      {
+        "duala": "diá",
+        "categorie": "n."
+      }
+    ],
+    "maintenant": [
+      {
+        "duala": "wéŋgɛ́",
+        "categorie": "adverbe"
+      },
+      {
+        "duala": "tátan",
+        "categorie": "adv.",
+        "contexte": "maintenant, actuellement"
+      }
+    ],
+    "maison": [
+      {
+        "duala": "ndabo",
+        "categorie": "n.",
+        "pluriel": "mandabo"
+      },
+      {
+        "duala": "mbóa",
+        "categorie": "nom"
+      },
+      {
+        "duala": "ndábo",
+        "categorie": "nom"
+      }
+    ],
+    "maman": [
+      {
+        "duala": "nyáŋgɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "manger": [
+      {
+        "duala": "da",
+        "categorie": "v."
+      },
+      {
+        "duala": "dá",
+        "categorie": "verbe"
+      }
+    ],
+    "manière de diriger": [
+      {
+        "duala": "bedíédí",
+        "categorie": "n.",
+        "contexte": "la manière de diriger, la conduite, l'accompagnement"
+      }
+    ],
+    "marcher": [
+      {
+        "duala": "danga",
+        "categorie": "v."
+      }
+    ],
+    "marché": [
+      {
+        "duala": "don",
+        "categorie": "n.",
+        "contexte": "le marché, shop"
+      }
+    ],
+    "marquer": [
+      {
+        "duala": "máka",
+        "categorie": "v.",
+        "contexte": "marquer, noter, broder, to mark"
+      },
+      {
+        "duala": "máki",
+        "categorie": "v.",
+        "contexte": "marquer, noter, broder, to mark"
+      }
+    ],
+    "maître": [
+      {
+        "duala": "sáŋgó",
+        "categorie": "nom"
+      }
+    ],
+    "maïs": [
+      {
+        "duala": "ángwa",
+        "categorie": "n.",
+        "contexte": "maïs"
+      }
+    ],
+    "membres": [
+      {
+        "duala": "bona",
+        "categorie": "n.",
+        "contexte": "les membres, les gens de, la famille"
+      }
+    ],
+    "menton": [
+      {
+        "duala": "ibɔ́du",
+        "categorie": "n."
+      }
+    ],
+    "mer": [
+      {
+        "duala": "tuba",
+        "categorie": "n."
+      },
+      {
+        "duala": "múnja",
+        "categorie": "nom"
+      }
+    ],
+    "merci": [
+      {
+        "duala": "Masoma",
+        "categorie": "interj."
+      },
+      {
+        "duala": "Na som",
+        "categorie": "loc.",
+        "contexte": "réponse à une salutation, « merci »"
+      },
+      {
+        "duala": "Na som jita",
+        "categorie": "loc.",
+        "contexte": "merci beaucoup"
+      }
+    ],
+    "mettre": [
+      {
+        "duala": "nenge",
+        "categorie": "v.",
+        "contexte": "mettre, placer, déposer, garder"
+      }
+    ],
+    "mille": [
+      {
+        "duala": "ikólí",
+        "categorie": "num."
+      }
+    ],
+    "moi": [
+      {
+        "duala": "mba",
+        "categorie": "pronom"
+      }
+    ],
+    "mois": [
+      {
+        "duala": "módi",
+        "categorie": "nom"
+      }
+    ],
+    "moment": [
+      {
+        "duala": "pónda",
+        "categorie": "nom"
+      }
+    ],
+    "monnaie": [
+      {
+        "duala": "kápa",
+        "categorie": "n.",
+        "contexte": "la monnaie, le centime"
+      }
+    ],
+    "monsieur": [
+      {
+        "duala": "sáŋgó",
+        "categorie": "nom"
+      }
+    ],
+    "montagne": [
+      {
+        "duala": "mudongo",
+        "categorie": "n.",
+        "pluriel": "midongo"
+      }
+    ],
+    "montrer": [
+      {
+        "duala": "léele",
+        "categorie": "v.",
+        "contexte": "montrer, enseigner, témoigner quelque chose"
+      }
+    ],
+    "morceau": [
+      {
+        "duala": "esúngu",
+        "categorie": "n.",
+        "contexte": "un morceau de, une pièce"
+      }
+    ],
+    "mot": [
+      {
+        "duala": "eyala",
+        "categorie": "nom"
+      }
+    ],
+    "mourir": [
+      {
+        "duala": "wɔ",
+        "categorie": "v."
+      }
+    ],
+    "muscle": [
+      {
+        "duala": "muson",
+        "categorie": "n."
+      }
+    ],
+    "mâchoire": [
+      {
+        "duala": "mpé",
+        "categorie": "n."
+      }
+    ],
+    "mère": [
+      {
+        "duala": "nyango",
+        "categorie": "n.",
+        "pluriel": "banyango"
+      },
+      {
+        "duala": "nyáŋgɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "nature": [
+      {
+        "duala": "be",
+        "categorie": "n.",
+        "contexte": "la nature, l'état, la qualité, l'être"
+      }
+    ],
+    "navigateur": [
+      {
+        "duala": "mibodû",
+        "categorie": "n.",
+        "contexte": "navigateur web (browser)"
+      }
+    ],
+    "navigation": [
+      {
+        "duala": "bodû",
+        "categorie": "n.",
+        "contexte": "la navigation, naviguer, surfer"
+      }
+    ],
+    "naviguer": [
+      {
+        "duala": "bodû",
+        "categorie": "v.",
+        "contexte": "naviguer, surfer, la navigation"
+      }
+    ],
+    "navire": [
+      {
+        "duala": "bóló",
+        "categorie": "nom"
+      }
+    ],
+    "neuf": [
+      {
+        "duala": "dibuá",
+        "categorie": "num."
+      }
+    ],
+    "nez": [
+      {
+        "duala": "mpemba",
+        "categorie": "n."
+      }
+    ],
+    "noir": [
+      {
+        "duala": "wíndi",
+        "categorie": "adj.",
+        "contexte": "noir"
+      }
+    ],
+    "noix de palme": [
+      {
+        "duala": "báŋgá",
+        "categorie": "nom"
+      }
+    ],
+    "nom": [
+      {
+        "duala": "dina",
+        "categorie": "n.",
+        "pluriel": "mina"
+      },
+      {
+        "duala": "dína",
+        "categorie": "nom"
+      }
+    ],
+    "nombril": [
+      {
+        "duala": "mutɔ́di",
+        "categorie": "n."
+      }
+    ],
+    "nommer": [
+      {
+        "duala": "belá",
+        "categorie": "verbe"
+      }
+    ],
+    "noter": [
+      {
+        "duala": "máka",
+        "categorie": "v.",
+        "contexte": "noter, marquer, broder"
+      }
+    ],
+    "nouer": [
+      {
+        "duala": "kámba",
+        "categorie": "v.",
+        "contexte": "nouer, lier, connecter"
+      }
+    ],
+    "nourriture": [
+      {
+        "duala": "dá",
+        "categorie": "n.",
+        "contexte": "la nourriture"
+      }
+    ],
+    "nous": [
+      {
+        "duala": "biso",
+        "categorie": "pronom"
+      }
+    ],
+    "nouveau": [
+      {
+        "duala": "peña",
+        "categorie": "adj."
+      }
+    ],
+    "nouvelles": [
+      {
+        "duala": "myangó",
+        "categorie": "n.",
+        "contexte": "les nouvelles"
+      },
+      {
+        "duala": "myendi",
+        "categorie": "n.",
+        "contexte": "les nouvelles"
+      }
+    ],
+    "nuit": [
+      {
+        "duala": "bulu",
+        "categorie": "n.",
+        "pluriel": "milu"
+      }
+    ],
+    "objectif": [
+      {
+        "duala": "ó",
+        "categorie": "n.",
+        "contexte": "l'objectif, pour, dans le but de"
+      }
+    ],
+    "obligation": [
+      {
+        "duala": "etom",
+        "categorie": "n.",
+        "contexte": "l'obligation, le devoir, la dette"
+      }
+    ],
+    "obligations": [
+      {
+        "duala": "betom",
+        "categorie": "n.",
+        "contexte": "pluriel de obligation, devoir, dette"
+      }
+    ],
+    "observer": [
+      {
+        "duala": "jombwa",
+        "categorie": "verbe"
+      }
+    ],
+    "occupation": [
+      {
+        "duala": "ébóló",
+        "categorie": "nom"
+      }
+    ],
+    "occupé": [
+      {
+        "duala": "wálamene",
+        "categorie": "adj./v.",
+        "contexte": "être occupé, pressé, n'avoir pas le temps"
+      }
+    ],
+    "océan": [
+      {
+        "duala": "múnja",
+        "categorie": "nom"
+      }
+    ],
+    "oiseau": [
+      {
+        "duala": "inɔn",
+        "categorie": "n.",
+        "pluriel": "lɔn"
+      }
+    ],
+    "ombre": [
+      {
+        "duala": "edíngédinge",
+        "categorie": "n.",
+        "contexte": "l'ombre, l'image, le tableau, la photo, la photographie"
+      }
+    ],
+    "ongle": [
+      {
+        "duala": "ńándi",
+        "categorie": "n."
+      }
+    ],
+    "opposition": [
+      {
+        "duala": "jaténgene",
+        "categorie": "n.",
+        "contexte": "l'opposition, le refus"
+      }
+    ],
+    "oracle": [
+      {
+        "duala": "ngámbí",
+        "categorie": "nom"
+      }
+    ],
+    "oreille": [
+      {
+        "duala": "tói",
+        "categorie": "n."
+      }
+    ],
+    "organiser": [
+      {
+        "duala": "ngando",
+        "categorie": "v.",
+        "contexte": "organiser une fête"
+      }
+    ],
+    "orteil": [
+      {
+        "duala": "muné m'a mwendé",
+        "categorie": "n."
+      }
+    ],
+    "os": [
+      {
+        "duala": "ewesé",
+        "categorie": "n."
+      }
+    ],
+    "outil": [
+      {
+        "duala": "elóngisan",
+        "categorie": "n.",
+        "contexte": "outil"
+      }
+    ],
+    "outils": [
+      {
+        "duala": "elóngisan",
+        "categorie": "n.",
+        "contexte": "outils"
+      }
+    ],
+    "ouvrir": [
+      {
+        "duala": "tele",
+        "categorie": "v."
+      }
+    ],
+    "ouvrir la porte": [
+      {
+        "duala": "téle",
+        "categorie": "loc. v.",
+        "contexte": "ouvrir la porte"
+      },
+      {
+        "duala": "jombe",
+        "categorie": "loc. v.",
+        "contexte": "ouvrir la porte"
+      }
+    ],
+    "ouvrir quelque chose à quelqu'un": [
+      {
+        "duala": "dubwea",
+        "categorie": "v.",
+        "contexte": "ouvrir quelque chose à quelqu'un"
+      },
+      {
+        "duala": "dubwedi",
+        "categorie": "v.",
+        "contexte": "ouvrir quelque chose à quelqu'un"
+      },
+      {
+        "duala": "dubwa",
+        "categorie": "v.",
+        "contexte": "ouvrir quelque chose à quelqu'un"
+      },
+      {
+        "duala": "dubwabe",
+        "categorie": "v.",
+        "contexte": "ouvrir quelque chose à quelqu'un"
+      }
+    ],
+    "page": [
+      {
+        "duala": "mapapá",
+        "categorie": "n.",
+        "pluriel": "dipapá",
+        "contexte": "la page, la feuille"
+      }
+    ],
+    "pages": [
+      {
+        "duala": "dipapá",
+        "categorie": "n.",
+        "contexte": "les pages, les feuilles (pluriel de mapapá)"
+      }
+    ],
+    "pain": [
+      {
+        "duala": "mboledi",
+        "categorie": "n.",
+        "pluriel": "mboledi"
+      }
+    ],
+    "paix": [
+      {
+        "duala": "mwɛ́ŋgɛ́",
+        "categorie": "nom"
+      }
+    ],
+    "palabre": [
+      {
+        "duala": "bwambo",
+        "categorie": "n.",
+        "contexte": "la palabre, le procès, la controverse, faire un discours"
+      }
+    ],
+    "palmier à huile": [
+      {
+        "duala": "báŋgá",
+        "categorie": "nom"
+      }
+    ],
+    "papa": [
+      {
+        "duala": "baba",
+        "categorie": "nom"
+      }
+    ],
+    "papier": [
+      {
+        "duala": "kaláti",
+        "categorie": "nom"
+      }
+    ],
+    "paquebot": [
+      {
+        "duala": "médi",
+        "categorie": "n.",
+        "contexte": "le paquebot, mail"
+      }
+    ],
+    "par": [
+      {
+        "duala": "ónola",
+        "categorie": "prép.",
+        "contexte": "par, à cause de, en raison de"
+      }
+    ],
+    "pari": [
+      {
+        "duala": "penda",
+        "categorie": "n.",
+        "contexte": "le pari, le doute, le concours, la compétition"
+      }
+    ],
+    "parler": [
+      {
+        "duala": "tɔpɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "kwalá",
+        "categorie": "verbe"
+      }
+    ],
+    "parole": [
+      {
+        "duala": "bwambo",
+        "categorie": "nom"
+      },
+      {
+        "duala": "ekwali",
+        "categorie": "nom"
+      },
+      {
+        "duala": "eyala",
+        "categorie": "nom"
+      }
+    ],
+    "partage": [
+      {
+        "duala": "musebako",
+        "categorie": "n.",
+        "contexte": "le partage, la distribution"
+      }
+    ],
+    "partager": [
+      {
+        "duala": "aba",
+        "categorie": "v.",
+        "contexte": "partager"
+      }
+    ],
+    "partenaire": [
+      {
+        "duala": "dikóm",
+        "categorie": "n.",
+        "contexte": "partenaire, ami"
+      }
+    ],
+    "partenaires": [
+      {
+        "duala": "makóm",
+        "categorie": "n.",
+        "contexte": "partenaires, amis"
+      }
+    ],
+    "partir": [
+      {
+        "duala": "ala",
+        "categorie": "v."
+      },
+      {
+        "duala": "ásumwe",
+        "categorie": "v.",
+        "contexte": "s'éloigner, se déconnecter"
+      }
+    ],
+    "passer par": [
+      {
+        "duala": "tómbea",
+        "categorie": "loc. v.",
+        "contexte": "passer vers, par quelque chose, à travers quelque chose"
+      },
+      {
+        "duala": "tómbedi",
+        "categorie": "loc. v.",
+        "contexte": "passer vers, par quelque chose, à travers quelque chose"
+      }
+    ],
+    "passer à travers": [
+      {
+        "duala": "tómbea",
+        "categorie": "loc. v.",
+        "contexte": "passer à travers quelque chose"
+      },
+      {
+        "duala": "tómbedi",
+        "categorie": "loc. v.",
+        "contexte": "passer à travers quelque chose"
+      }
+    ],
+    "passé": [
+      {
+        "duala": "bolanan",
+        "categorie": "n./adj.",
+        "contexte": "quelque chose qui est passé, past"
+      },
+      {
+        "duala": "bolan",
+        "categorie": "n./adj.",
+        "contexte": "quelque chose qui est passé, past"
+      }
+    ],
+    "patrie": [
+      {
+        "duala": "mbóa",
+        "categorie": "nom"
+      }
+    ],
+    "paume": [
+      {
+        "duala": "tangá lá diá",
+        "categorie": "n."
+      }
+    ],
+    "payer": [
+      {
+        "duala": "sanga",
+        "categorie": "v.",
+        "contexte": "payer, cotiser"
+      }
+    ],
+    "payer l'impôt": [
+      {
+        "duala": "njangí",
+        "categorie": "loc. v.",
+        "contexte": "payer l'impôt, cotiser"
+      }
+    ],
+    "payer pour": [
+      {
+        "duala": "sáwea",
+        "categorie": "loc. v.",
+        "contexte": "l'action de payer pour quelque chose ou pour quelqu'un"
+      }
+    ],
+    "pays": [
+      {
+        "duala": "ekombo",
+        "categorie": "n.",
+        "pluriel": "bekombo"
+      }
+    ],
+    "pays (pluriel)": [
+      {
+        "duala": "bekombo",
+        "categorie": "n.",
+        "contexte": "les pays, les régions (pluriel de ekombo)"
+      }
+    ],
+    "peau": [
+      {
+        "duala": "eyobo",
+        "categorie": "nom"
+      }
+    ],
+    "pensée": [
+      {
+        "duala": "jongele",
+        "categorie": "n.",
+        "contexte": "la pensée, l'idée, l'opinion, le souvenir, la commémoration"
+      }
+    ],
+    "permettre": [
+      {
+        "duala": "bola",
+        "categorie": "v.",
+        "contexte": "permettre, autoriser"
+      }
+    ],
+    "personne": [
+      {
+        "duala": "móto",
+        "categorie": "nom"
+      }
+    ],
+    "petit": [
+      {
+        "duala": "sadi",
+        "categorie": "adj."
+      }
+    ],
+    "peu de chose": [
+      {
+        "duala": "lambo disadi",
+        "categorie": "loc. n.",
+        "contexte": "peu de chose"
+      }
+    ],
+    "photo": [
+      {
+        "duala": "edíngédinge",
+        "categorie": "n.",
+        "contexte": "la photo, la photographie, l'image, le tableau"
+      }
+    ],
+    "photographie": [
+      {
+        "duala": "edíngédinge",
+        "categorie": "n.",
+        "contexte": "la photographie, la photo, l'image, le tableau"
+      }
+    ],
+    "photos": [
+      {
+        "duala": "bedíngédinge",
+        "categorie": "n.",
+        "contexte": "pluriel de photo, image, tableau"
+      }
+    ],
+    "pied": [
+      {
+        "duala": "mukɔkɔ",
+        "categorie": "n.",
+        "pluriel": "mikɔkɔ",
+        "contexte": "jambe/pied"
+      },
+      {
+        "duala": "etandi",
+        "categorie": "n.",
+        "pluriel": "betandi",
+        "contexte": "plante du pied"
+      },
+      {
+        "duala": "mwendé",
+        "categorie": "n."
+      }
+    ],
+    "pierre": [
+      {
+        "duala": "dale",
+        "categorie": "n.",
+        "pluriel": "male"
+      }
+    ],
+    "piloter": [
+      {
+        "duala": "yuele",
+        "categorie": "v.",
+        "contexte": "piloter, diriger, guider"
+      }
+    ],
+    "pirogue": [
+      {
+        "duala": "bóló",
+        "categorie": "nom"
+      }
+    ],
+    "pièce": [
+      {
+        "duala": "esúngu",
+        "categorie": "n.",
+        "contexte": "une pièce, un morceau de"
+      }
+    ],
+    "place": [
+      {
+        "duala": "epólo",
+        "categorie": "n.",
+        "contexte": "la place, l'emplacement, l'espace, le rang"
+      },
+      {
+        "duala": "epólósó",
+        "categorie": "n.",
+        "contexte": "la place, l'emplacement, l'espace, le rang"
+      }
+    ],
+    "placer": [
+      {
+        "duala": "nenge",
+        "categorie": "v.",
+        "contexte": "placer, déposer, garder, mettre"
+      }
+    ],
+    "plage": [
+      {
+        "duala": "dibó",
+        "categorie": "nom"
+      }
+    ],
+    "plaisir": [
+      {
+        "duala": "enenge",
+        "categorie": "n.",
+        "pluriel": "myenge",
+        "contexte": "le plaisir, l'amusement, le divertissement"
+      }
+    ],
+    "pluie": [
+      {
+        "duala": "mbua",
+        "categorie": "n."
+      },
+      {
+        "duala": "mbúa",
+        "categorie": "nom"
+      }
+    ],
+    "poisson": [
+      {
+        "duala": "sue",
+        "categorie": "n.",
+        "pluriel": "sue"
+      },
+      {
+        "duala": "sú",
+        "categorie": "nom"
+      }
+    ],
+    "poitrine": [
+      {
+        "duala": "bwangá",
+        "categorie": "n."
+      }
+    ],
+    "port": [
+      {
+        "duala": "dibó",
+        "categorie": "nom"
+      }
+    ],
+    "poser sur": [
+      {
+        "duala": "nengele",
+        "categorie": "loc. v.",
+        "contexte": "poser sur quelque chose, conserver"
+      }
+    ],
+    "poule": [
+      {
+        "duala": "wúba",
+        "categorie": "nom"
+      }
+    ],
+    "pour": [
+      {
+        "duala": "ó",
+        "categorie": "prép.",
+        "contexte": "pour, dans le but de, l'objectif, à, vers, de (la direction)"
+      }
+    ],
+    "poursuivre": [
+      {
+        "duala": "jángwa",
+        "categorie": "verbe"
+      }
+    ],
+    "poursuivre continuellement": [
+      {
+        "duala": "bupisane",
+        "categorie": "loc. v.",
+        "contexte": "poursuivre continuellement, suivant"
+      }
+    ],
+    "poussière": [
+      {
+        "duala": "dú",
+        "categorie": "nom"
+      }
+    ],
+    "prendre": [
+      {
+        "duala": "nɔngɔ",
+        "categorie": "v."
+      }
+    ],
+    "prendre soin": [
+      {
+        "duala": "bóngwa",
+        "categorie": "loc. v.",
+        "contexte": "prendre soin de quelqu'un, soigner"
+      },
+      {
+        "duala": "bóngwane",
+        "categorie": "loc. v.",
+        "contexte": "prendre soin de quelqu'un, soigner"
+      }
+    ],
+    "presser": [
+      {
+        "duala": "wálamene",
+        "categorie": "v.",
+        "contexte": "presser, activer"
+      }
+    ],
+    "pressé": [
+      {
+        "duala": "wálamene",
+        "categorie": "adj./v.",
+        "contexte": "être pressé, occupé, n'avoir pas le temps"
+      }
+    ],
+    "prix": [
+      {
+        "duala": "musúsedi",
+        "categorie": "n.",
+        "contexte": "le prix"
+      }
+    ],
+    "proclamation": [
+      {
+        "duala": "dikálo",
+        "categorie": "n.",
+        "contexte": "la proclamation, l'annonce, l'avis"
+      }
+    ],
+    "procès": [
+      {
+        "duala": "bwambo",
+        "categorie": "n.",
+        "contexte": "le procès, la palabre, la controverse"
+      }
+    ],
+    "prolonger": [
+      {
+        "duala": "onga",
+        "categorie": "v.",
+        "contexte": "prolonger, allonger, ajouter"
+      }
+    ],
+    "proposer": [
+      {
+        "duala": "mongele",
+        "categorie": "v.",
+        "contexte": "proposer, faire des propositions, proposal"
+      }
+    ],
+    "proposition": [
+      {
+        "duala": "mongele",
+        "categorie": "n.",
+        "contexte": "proposition, faire des propositions"
+      }
+    ],
+    "préférer": [
+      {
+        "duala": "pepa",
+        "categorie": "v.",
+        "contexte": "préférer, choisir"
+      }
+    ],
+    "prénom": [
+      {
+        "duala": "dína",
+        "categorie": "nom"
+      }
+    ],
+    "publication": [
+      {
+        "duala": "dikálo",
+        "categorie": "n.",
+        "contexte": "la publication, l'annonce, l'avis"
+      }
+    ],
+    "puis": [
+      {
+        "duala": "denge",
+        "categorie": "adv.",
+        "contexte": "puis, ensuite, alors"
+      }
+    ],
+    "puissance": [
+      {
+        "duala": "ngíña",
+        "categorie": "nom"
+      }
+    ],
+    "punition": [
+      {
+        "duala": "bekókísédí",
+        "categorie": "n.",
+        "contexte": "la punition, la correction, la condamnation, l'amende"
+      }
+    ],
+    "père": [
+      {
+        "duala": "sango",
+        "categorie": "n.",
+        "pluriel": "basango"
+      },
+      {
+        "duala": "baba",
+        "categorie": "nom"
+      },
+      {
+        "duala": "sáŋgó",
+        "categorie": "nom"
+      }
+    ],
+    "qu'est-ce que": [
+      {
+        "duala": "njé",
+        "categorie": "pronom interrogatif"
+      }
+    ],
+    "qualité": [
+      {
+        "duala": "be",
+        "categorie": "n.",
+        "contexte": "la qualité, l'état, la nature"
+      }
+    ],
+    "qualité durable": [
+      {
+        "duala": "nakisane",
+        "categorie": "loc. n.",
+        "contexte": "qualité durable, haute qualité"
+      }
+    ],
+    "quartier": [
+      {
+        "duala": "bona",
+        "categorie": "n.",
+        "contexte": "le quartier, le clan, les gens de"
+      }
+    ],
+    "quatre": [
+      {
+        "duala": "ɓénɛ́j",
+        "categorie": "num."
+      }
+    ],
+    "quel": [
+      {
+        "duala": "njá",
+        "categorie": "pronom interrogatif"
+      }
+    ],
+    "quelques": [
+      {
+        "duala": "iwó",
+        "categorie": "dét. ind.",
+        "contexte": "quelques, certains, quelques-uns"
+      }
+    ],
+    "question": [
+      {
+        "duala": "myédi",
+        "categorie": "n.",
+        "contexte": "question, interrogation"
+      },
+      {
+        "duala": "myúédi",
+        "categorie": "n.",
+        "contexte": "question, demande, interrogation"
+      }
+    ],
+    "qui": [
+      {
+        "duala": "njá",
+        "categorie": "pronom interrogatif"
+      }
+    ],
+    "quoi": [
+      {
+        "duala": "njé",
+        "categorie": "pronom interrogatif"
+      }
+    ],
+    "raconter": [
+      {
+        "duala": "lánga",
+        "categorie": "verbe"
+      }
+    ],
+    "ramasser": [
+      {
+        "duala": "kokwa",
+        "categorie": "v.",
+        "contexte": "ramasser, accumuler, grappiller"
+      },
+      {
+        "duala": "kokwo",
+        "categorie": "v.",
+        "contexte": "ramasser, accumuler, grappiller"
+      }
+    ],
+    "rang": [
+      {
+        "duala": "epólo",
+        "categorie": "n.",
+        "contexte": "le rang, la place, l'emplacement"
+      }
+    ],
+    "ratifier": [
+      {
+        "duala": "bamse",
+        "categorie": "v.",
+        "contexte": "ratifier, approuver, confirmer"
+      }
+    ],
+    "rectification": [
+      {
+        "duala": "mpongulan",
+        "categorie": "n.",
+        "contexte": "la rectification, la correction, l'amendement"
+      }
+    ],
+    "refus": [
+      {
+        "duala": "jaténgene",
+        "categorie": "n.",
+        "contexte": "le refus, l'opposition"
+      }
+    ],
+    "regard": [
+      {
+        "duala": "dísɔ",
+        "categorie": "nom"
+      }
+    ],
+    "regarder": [
+      {
+        "duala": "ombwa",
+        "categorie": "v."
+      },
+      {
+        "duala": "ɛ́nɛ",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "jombwa",
+        "categorie": "verbe"
+      }
+    ],
+    "rejoindre": [
+      {
+        "duala": "dongamene",
+        "categorie": "v.",
+        "contexte": "rejoindre"
+      }
+    ],
+    "relier": [
+      {
+        "duala": "onga",
+        "categorie": "v.",
+        "contexte": "relier, ajouter, prolonger"
+      },
+      {
+        "duala": "káka",
+        "categorie": "v.",
+        "contexte": "relier, lier, attacher"
+      }
+    ],
+    "rembourser": [
+      {
+        "duala": "sáwa",
+        "categorie": "v.",
+        "contexte": "rembourser, acquitter"
+      }
+    ],
+    "remplir": [
+      {
+        "duala": "onge",
+        "categorie": "v.",
+        "contexte": "remplir, accumuler, entasser, fill"
+      }
+    ],
+    "rencontre": [
+      {
+        "duala": "eboman",
+        "categorie": "n.",
+        "pluriel": "beboman",
+        "contexte": "la rencontre"
+      }
+    ],
+    "rencontres": [
+      {
+        "duala": "beboman",
+        "categorie": "n.",
+        "contexte": "les rencontres (pluriel de eboman)"
+      }
+    ],
+    "rester": [
+      {
+        "duala": "jane",
+        "categorie": "v.",
+        "contexte": "rester, demeurer, se connecter, sign up"
+      }
+    ],
+    "revenants": [
+      {
+        "duala": "bedímo",
+        "categorie": "nom (pluriel de edímo)"
+      }
+    ],
+    "rien": [
+      {
+        "duala": "to lambo",
+        "categorie": "pron./n.",
+        "contexte": "rien, le vide"
+      }
+    ],
+    "rire": [
+      {
+        "duala": "lɔ",
+        "categorie": "v."
+      }
+    ],
+    "rive": [
+      {
+        "duala": "dibó",
+        "categorie": "nom"
+      }
+    ],
+    "rivière": [
+      {
+        "duala": "madíbá",
+        "categorie": "nom"
+      }
+    ],
+    "route": [
+      {
+        "duala": "ngea",
+        "categorie": "n."
+      }
+    ],
+    "règle": [
+      {
+        "duala": "eyia",
+        "categorie": "n.",
+        "contexte": "règle (singulier)"
+      }
+    ],
+    "règles": [
+      {
+        "duala": "beyia",
+        "categorie": "n.",
+        "contexte": "les règles"
+      }
+    ],
+    "région": [
+      {
+        "duala": "ekombo",
+        "categorie": "n.",
+        "pluriel": "bekombo",
+        "contexte": "la région, le pays"
+      }
+    ],
+    "régions": [
+      {
+        "duala": "bekombo",
+        "categorie": "n.",
+        "contexte": "les régions, les pays (pluriel de ekombo)"
+      }
+    ],
+    "réplique": [
+      {
+        "duala": "jálabe",
+        "categorie": "n.",
+        "contexte": "la réplique, la réponse"
+      }
+    ],
+    "réponse": [
+      {
+        "duala": "byö",
+        "categorie": "n.",
+        "contexte": "réponse à la question"
+      },
+      {
+        "duala": "pilo",
+        "categorie": "n.",
+        "contexte": "réponse à la question"
+      },
+      {
+        "duala": "jálabe",
+        "categorie": "n.",
+        "contexte": "la réponse, la réplique"
+      }
+    ],
+    "réputation": [
+      {
+        "duala": "dína",
+        "categorie": "nom"
+      }
+    ],
+    "révéler": [
+      {
+        "duala": "bïse",
+        "categorie": "v.",
+        "contexte": "révéler, faire savoir, annoncer"
+      }
+    ],
+    "s'habiller": [
+      {
+        "duala": "bóto",
+        "categorie": "v.",
+        "contexte": "s'habiller"
+      }
+    ],
+    "s'il te plaît": [
+      {
+        "duala": "Pardon",
+        "categorie": "interj.",
+        "contexte": "usage camerounais, également utilisé pour exprimer une demande"
+      },
+      {
+        "duala": "I beg",
+        "categorie": "loc.",
+        "contexte": "emprunté au pidgin, utilisé dans le camfranglais"
+      }
+    ],
+    "saison des pluies": [
+      {
+        "duala": "mbú",
+        "categorie": "nom"
+      }
+    ],
+    "saison sèche": [
+      {
+        "duala": "eláŋgá",
+        "categorie": "nom"
+      }
+    ],
+    "sans exception": [
+      {
+        "duala": "biso bése",
+        "categorie": "loc.",
+        "contexte": "sans exception, ensemble"
+      }
+    ],
+    "santé": [
+      {
+        "duala": "nyólo",
+        "categorie": "nom"
+      }
+    ],
+    "sauter par-dessus": [
+      {
+        "duala": "kata",
+        "categorie": "loc. v.",
+        "contexte": "sauter par-dessus, franchir"
+      },
+      {
+        "duala": "katí",
+        "categorie": "loc. v.",
+        "contexte": "sauter par-dessus, franchir"
+      }
+    ],
+    "sauvegarder": [
+      {
+        "duala": "jan",
+        "categorie": "v.",
+        "contexte": "sauvegarder, garder, enregistrer"
+      }
+    ],
+    "savoir": [
+      {
+        "duala": "bia",
+        "categorie": "v."
+      }
+    ],
+    "se connecter": [
+      {
+        "duala": "jane",
+        "categorie": "v.",
+        "contexte": "se connecter, sign up, rester, demeurer"
+      },
+      {
+        "duala": "kámba",
+        "categorie": "v.",
+        "contexte": "se connecter, connecter, connexion"
+      }
+    ],
+    "se déshabiller": [
+      {
+        "duala": "songwa",
+        "categorie": "v.",
+        "contexte": "se déshabiller"
+      }
+    ],
+    "se porter": [
+      {
+        "duala": "be",
+        "categorie": "v.",
+        "contexte": "se porter, vivre, être"
+      }
+    ],
+    "se trouver": [
+      {
+        "duala": "bá",
+        "categorie": "verbe"
+      }
+    ],
+    "secourir": [
+      {
+        "duala": "ɔ́ŋgwanɛ",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "óngwane",
+        "categorie": "v.",
+        "contexte": "secourir, aider, assister"
+      }
+    ],
+    "seigneur": [
+      {
+        "duala": "sáŋgó",
+        "categorie": "nom"
+      }
+    ],
+    "sein": [
+      {
+        "duala": "dibɛ̌",
+        "categorie": "n."
+      }
+    ],
+    "semaine": [
+      {
+        "duala": "wíki",
+        "categorie": "n.",
+        "contexte": "la semaine"
+      },
+      {
+        "duala": "wóki",
+        "categorie": "n.",
+        "contexte": "la semaine"
+      }
+    ],
+    "sentiment": [
+      {
+        "duala": "muléma",
+        "categorie": "nom"
+      }
+    ],
+    "sept": [
+      {
+        "duala": "sǎmbá",
+        "categorie": "num."
+      }
+    ],
+    "serré": [
+      {
+        "duala": "wálamene",
+        "categorie": "adj./v.",
+        "contexte": "être serré, étroit"
+      }
+    ],
+    "shop": [
+      {
+        "duala": "don",
+        "categorie": "n.",
+        "contexte": "shop, le marché"
+      }
+    ],
+    "six": [
+      {
+        "duala": "mutóɓá",
+        "categorie": "num."
+      }
+    ],
+    "société": [
+      {
+        "duala": "mwemba",
+        "categorie": "n.",
+        "contexte": "la société, l'association, la communauté"
+      }
+    ],
+    "soi-même": [
+      {
+        "duala": "nyólo",
+        "categorie": "nom"
+      }
+    ],
+    "soigner": [
+      {
+        "duala": "jombwa",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "bóngwa",
+        "categorie": "v.",
+        "contexte": "soigner, prendre soin de quelqu'un"
+      },
+      {
+        "duala": "bóngwane",
+        "categorie": "v.",
+        "contexte": "soigner, prendre soin de quelqu'un"
+      }
+    ],
+    "soleil": [
+      {
+        "duala": "wei",
+        "categorie": "n."
+      }
+    ],
+    "sombre": [
+      {
+        "duala": "wínda",
+        "categorie": "adj./v.",
+        "contexte": "sombre, être sombre"
+      }
+    ],
+    "sonner": [
+      {
+        "duala": "tóŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "sortir": [
+      {
+        "duala": "busa",
+        "categorie": "v."
+      }
+    ],
+    "souffrir": [
+      {
+        "duala": "bóa",
+        "categorie": "verbe"
+      }
+    ],
+    "sourcil": [
+      {
+        "duala": "kiy'a dísɔ",
+        "categorie": "n."
+      }
+    ],
+    "souvenir": [
+      {
+        "duala": "jongele",
+        "categorie": "n.",
+        "contexte": "le souvenir, la commémoration, la pensée, l'idée"
+      }
+    ],
+    "suivant": [
+      {
+        "duala": "bupisane",
+        "categorie": "adj./v.",
+        "contexte": "suivant, poursuivre continuellement"
+      }
+    ],
+    "sujet": [
+      {
+        "duala": "m'ekwáli",
+        "categorie": "n.",
+        "contexte": "le sujet de la conversation, topic"
+      },
+      {
+        "duala": "mulopo",
+        "categorie": "n.",
+        "contexte": "la chose principale, le chef, la tête, le sujet"
+      }
+    ],
+    "sujets": [
+      {
+        "duala": "bekwáli",
+        "categorie": "n.",
+        "contexte": "pluriel de sujet"
+      }
+    ],
+    "supprimer": [
+      {
+        "duala": "ímea",
+        "categorie": "v.",
+        "contexte": "supprimer, jeter, lancer"
+      }
+    ],
+    "sur": [
+      {
+        "duala": "á",
+        "categorie": "préposition"
+      }
+    ],
+    "surfer": [
+      {
+        "duala": "bodû",
+        "categorie": "v.",
+        "contexte": "surfer, naviguer"
+      }
+    ],
+    "sécheresse": [
+      {
+        "duala": "eláŋgá",
+        "categorie": "nom"
+      }
+    ],
+    "ta": [
+      {
+        "duala": "bóngo",
+        "categorie": "pron. poss.",
+        "contexte": "ta, ton, tes, your, yours"
+      }
+    ],
+    "table": [
+      {
+        "duala": "tébedi",
+        "categorie": "n.",
+        "contexte": "la table"
+      }
+    ],
+    "tableau": [
+      {
+        "duala": "edíngédinge",
+        "categorie": "n.",
+        "contexte": "le tableau, l'image, la photo, l'ombre"
+      }
+    ],
+    "talon": [
+      {
+        "duala": "tíndí",
+        "categorie": "n."
+      }
+    ],
+    "temps": [
+      {
+        "duala": "pónda",
+        "categorie": "nom"
+      }
+    ],
+    "temps changeant": [
+      {
+        "duala": "bewéiwéi",
+        "categorie": "n.",
+        "contexte": "un temps changeant, time clock, time"
+      }
+    ],
+    "terme": [
+      {
+        "duala": "eyala",
+        "categorie": "nom"
+      }
+    ],
+    "terre": [
+      {
+        "duala": "wase",
+        "categorie": "n."
+      },
+      {
+        "duala": "mudi",
+        "categorie": "n.",
+        "contexte": "sol"
+      }
+    ],
+    "tes": [
+      {
+        "duala": "bóngo",
+        "categorie": "pron. poss.",
+        "contexte": "tes, ton, ta, your, yours"
+      }
+    ],
+    "time": [
+      {
+        "duala": "bewéiwéi",
+        "categorie": "n.",
+        "contexte": "time, time clock, un temps changeant"
+      }
+    ],
+    "time clock": [
+      {
+        "duala": "bewéiwéi",
+        "categorie": "n.",
+        "contexte": "time clock, time, un temps changeant"
+      }
+    ],
+    "toi": [
+      {
+        "duala": "wá",
+        "categorie": "adverbe / pronom"
+      }
+    ],
+    "tomber": [
+      {
+        "duala": "kwédi",
+        "categorie": "v.",
+        "contexte": "tomber, arriver à quelque chose"
+      },
+      {
+        "duala": "kwélea",
+        "categorie": "v.",
+        "contexte": "atteindre quelque chose, tomber sur, arriver à quelque chose"
+      },
+      {
+        "duala": "kwéledi",
+        "categorie": "v.",
+        "contexte": "atteindre quelque chose, tomber sur, arriver à quelque chose"
+      }
+    ],
+    "ton": [
+      {
+        "duala": "bóngo",
+        "categorie": "pron. poss.",
+        "contexte": "ton, ta, tes, your, yours"
+      }
+    ],
+    "tontine": [
+      {
+        "duala": "njangí",
+        "categorie": "n.",
+        "contexte": "la tontine, la cotisation"
+      }
+    ],
+    "toucher": [
+      {
+        "duala": "tama",
+        "categorie": "v.",
+        "contexte": "toucher, trouver, deviner"
+      },
+      {
+        "duala": "tam",
+        "categorie": "v.",
+        "contexte": "toucher, trouver, deviner"
+      }
+    ],
+    "tout le monde": [
+      {
+        "duala": "bato bése",
+        "categorie": "loc.",
+        "contexte": "tout le monde, everyone"
+      }
+    ],
+    "traduction": [
+      {
+        "duala": "túkwa",
+        "categorie": "n.",
+        "contexte": "la traduction, traduire un discours"
+      }
+    ],
+    "traduire": [
+      {
+        "duala": "túkwa",
+        "categorie": "v.",
+        "contexte": "traduire un discours, traduction"
+      }
+    ],
+    "travail": [
+      {
+        "duala": "ébóló",
+        "categorie": "nom"
+      }
+    ],
+    "travailler": [
+      {
+        "duala": "bola ebolo",
+        "categorie": "loc. v."
+      }
+    ],
+    "traverser": [
+      {
+        "duala": "kata",
+        "categorie": "v.",
+        "contexte": "traverser, franchir, sauter par-dessus"
+      },
+      {
+        "duala": "katí",
+        "categorie": "v.",
+        "contexte": "traverser, franchir, sauter par-dessus"
+      }
+    ],
+    "tresser": [
+      {
+        "duala": "lɔ́ŋgɔ́",
+        "categorie": "verbe"
+      }
+    ],
+    "trois": [
+      {
+        "duala": "malá",
+        "categorie": "nom"
+      }
+    ],
+    "trouver": [
+      {
+        "duala": "sɔ",
+        "categorie": "v."
+      },
+      {
+        "duala": "tama",
+        "categorie": "v.",
+        "contexte": "trouver, toucher, deviner"
+      },
+      {
+        "duala": "tam",
+        "categorie": "v.",
+        "contexte": "trouver, toucher, deviner"
+      }
+    ],
+    "tâche": [
+      {
+        "duala": "ébóló",
+        "categorie": "nom"
+      }
+    ],
+    "témoigner": [
+      {
+        "duala": "léele",
+        "categorie": "v.",
+        "contexte": "témoigner quelque chose, montrer, enseigner"
+      }
+    ],
+    "tête": [
+      {
+        "duala": "mulopo",
+        "categorie": "n.",
+        "contexte": "la tête, le chef, le sujet"
+      }
+    ],
+    "un": [
+      {
+        "duala": "ewɔ́",
+        "categorie": "num."
+      }
+    ],
+    "veiller sur": [
+      {
+        "duala": "jombwa",
+        "categorie": "verbe"
+      }
+    ],
+    "venir": [
+      {
+        "duala": "ya",
+        "categorie": "v."
+      },
+      {
+        "duala": "fɔ́",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "yá",
+        "categorie": "verbe"
+      }
+    ],
+    "ventre": [
+      {
+        "duala": "dibum",
+        "categorie": "n.",
+        "pluriel": "mabum"
+      }
+    ],
+    "vers": [
+      {
+        "duala": "á",
+        "categorie": "préposition"
+      }
+    ],
+    "vide": [
+      {
+        "duala": "to lambo",
+        "categorie": "n.",
+        "contexte": "le vide, rien"
+      }
+    ],
+    "vierge": [
+      {
+        "duala": "ngɔ́ndɔ́",
+        "categorie": "nom"
+      }
+    ],
+    "vieux": [
+      {
+        "duala": "mudun",
+        "categorie": "adj.",
+        "contexte": "vieux (singulier)"
+      }
+    ],
+    "vieux (pluriel)": [
+      {
+        "duala": "midun",
+        "categorie": "adj.",
+        "contexte": "vieux (pluriel)"
+      }
+    ],
+    "vigueur": [
+      {
+        "duala": "ngíña",
+        "categorie": "nom"
+      }
+    ],
+    "village": [
+      {
+        "duala": "mboa",
+        "categorie": "n."
+      },
+      {
+        "duala": "mbóa",
+        "categorie": "nom"
+      },
+      {
+        "duala": "mundi",
+        "categorie": "n.",
+        "contexte": "village, ville"
+      }
+    ],
+    "ville": [
+      {
+        "duala": "mundi",
+        "categorie": "n.",
+        "contexte": "ville, village"
+      }
+    ],
+    "visage": [
+      {
+        "duala": "bosó",
+        "categorie": "n."
+      }
+    ],
+    "visiteur": [
+      {
+        "duala": "mwen",
+        "categorie": "n.",
+        "pluriel": "ben",
+        "contexte": "le visiteur, l'hôte, l'étranger"
+      }
+    ],
+    "visiteurs": [
+      {
+        "duala": "ben",
+        "categorie": "n.",
+        "contexte": "les visiteurs, les hôtes, les étrangers (pluriel de mwen)"
+      }
+    ],
+    "vivre": [
+      {
+        "duala": "be",
+        "categorie": "v.",
+        "contexte": "vivre, être, se porter"
+      }
+    ],
+    "voir": [
+      {
+        "duala": "ɛnɛ",
+        "categorie": "v."
+      },
+      {
+        "duala": "ɛ́nɛ",
+        "categorie": "verbe"
+      }
+    ],
+    "volaille": [
+      {
+        "duala": "wúba",
+        "categorie": "nom"
+      }
+    ],
+    "vouloir": [
+      {
+        "duala": "pula",
+        "categorie": "v."
+      },
+      {
+        "duala": "púla",
+        "categorie": "v.",
+        "contexte": "vouloir"
+      },
+      {
+        "duala": "síŋga",
+        "categorie": "verbe"
+      }
+    ],
+    "vous": [
+      {
+        "duala": "lo",
+        "categorie": "pronom"
+      }
+    ],
+    "voyager": [
+      {
+        "duala": "yénga",
+        "categorie": "v.",
+        "contexte": "voyager"
+      },
+      {
+        "duala": "dangwa",
+        "categorie": "v.",
+        "contexte": "voyager à pied"
+      }
+    ],
+    "voyager à pied": [
+      {
+        "duala": "dangwa",
+        "categorie": "loc. v.",
+        "contexte": "voyager à pied"
+      }
+    ],
+    "vrai": [
+      {
+        "duala": "mbale",
+        "categorie": "adj.",
+        "contexte": "vrai, la vérité"
+      }
+    ],
+    "vélo": [
+      {
+        "duala": "ma mundi",
+        "categorie": "n.",
+        "contexte": "le vélo, bicyclette"
+      }
+    ],
+    "vérité": [
+      {
+        "duala": "mbale",
+        "categorie": "n.",
+        "contexte": "la vérité, vrai"
+      }
+    ],
+    "vêtement": [
+      {
+        "duala": "mbóti",
+        "categorie": "nom"
+      }
+    ],
+    "à": [
+      {
+        "duala": "á",
+        "categorie": "préposition"
+      },
+      {
+        "duala": "ó",
+        "categorie": "prép.",
+        "contexte": "à, dans"
+      }
+    ],
+    "à cause de": [
+      {
+        "duala": "ónola",
+        "categorie": "loc. prép.",
+        "contexte": "à cause de, par, en raison de, au sujet de"
+      }
+    ],
+    "à propos": [
+      {
+        "duala": "ónola",
+        "categorie": "loc. prép.",
+        "contexte": "à propos de, au sujet de"
+      }
+    ],
+    "écorce": [
+      {
+        "duala": "eyobo",
+        "categorie": "nom"
+      }
+    ],
+    "écouter": [
+      {
+        "duala": "sengane",
+        "categorie": "v."
+      }
+    ],
+    "écrire": [
+      {
+        "duala": "tila",
+        "categorie": "v."
+      },
+      {
+        "duala": "tíla",
+        "categorie": "verbe"
+      }
+    ],
+    "écrit": [
+      {
+        "duala": "kaláti",
+        "categorie": "nom"
+      }
+    ],
+    "édifier": [
+      {
+        "duala": "lónga",
+        "categorie": "v.",
+        "contexte": "édifier, bâtir, construire"
+      },
+      {
+        "duala": "lóngi",
+        "categorie": "v.",
+        "contexte": "édifier, bâtir, construire"
+      }
+    ],
+    "éléphant": [
+      {
+        "duala": "njɔu",
+        "categorie": "nom"
+      }
+    ],
+    "épaule": [
+      {
+        "duala": "dikata",
+        "categorie": "n."
+      }
+    ],
+    "époque": [
+      {
+        "duala": "pónda",
+        "categorie": "nom"
+      }
+    ],
+    "épouse": [
+      {
+        "duala": "míŋga",
+        "categorie": "nom"
+      }
+    ],
+    "équipe": [
+      {
+        "duala": "diá nongo",
+        "categorie": "n.",
+        "contexte": "une équipe"
+      }
+    ],
+    "état": [
+      {
+        "duala": "be",
+        "categorie": "n.",
+        "contexte": "l'état, la nature, la qualité"
+      }
+    ],
+    "étoffe": [
+      {
+        "duala": "mbóti",
+        "categorie": "nom"
+      }
+    ],
+    "étranger": [
+      {
+        "duala": "mwen",
+        "categorie": "n.",
+        "pluriel": "ben",
+        "contexte": "l'étranger, l'hôte, le visiteur"
+      }
+    ],
+    "étrangers": [
+      {
+        "duala": "ben",
+        "categorie": "n.",
+        "contexte": "les étrangers, les visiteurs (pluriel de mwen)"
+      }
+    ],
+    "étroit": [
+      {
+        "duala": "wálamene",
+        "categorie": "adj./v.",
+        "contexte": "être étroit, serré"
+      }
+    ],
+    "être": [
+      {
+        "duala": "bá",
+        "categorie": "verbe"
+      },
+      {
+        "duala": "yé",
+        "categorie": "verbe / pronom"
+      },
+      {
+        "duala": "be",
+        "categorie": "v./n.",
+        "contexte": "être, vivre, se porter, l'être, l'existence, la nature, l'état, la qualité"
+      }
+    ],
+    "être créé": [
+      {
+        "duala": "bókabele",
+        "categorie": "v.",
+        "contexte": "être créé, organisé"
+      }
+    ],
+    "être humain": [
+      {
+        "duala": "móto",
+        "categorie": "nom"
+      }
+    ],
+    "être malade": [
+      {
+        "duala": "bóa",
+        "categorie": "verbe"
+      }
+    ],
+    "être organisé": [
+      {
+        "duala": "bókabele",
+        "categorie": "v.",
+        "contexte": "être organisé, créé"
+      }
+    ],
+    "être sombre": [
+      {
+        "duala": "wínda",
+        "categorie": "loc. v.",
+        "contexte": "être sombre, sombre"
+      }
+    ],
+    "œil": [
+      {
+        "duala": "disɔ",
+        "categorie": "n.",
+        "pluriel": "misɔ"
+      },
+      {
+        "duala": "dísɔ",
+        "categorie": "nom"
+      }
+    ]
+  }
+}
